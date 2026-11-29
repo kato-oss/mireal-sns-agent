@@ -9833,6 +9833,26 @@
       "fb_post_id": "1120701334458496_122135552889301053",
       "source_url": "https://www.engadget.com/2325263/free-music-streaming-services/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-11-29T08:27:59Z",
+      "date": "2026-11-29",
+      "weekday": "日",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Are Intel Arc GPUs still worth buying in 2026?",
+      "template": "T_overlay",
+      "heading_image": "Intel Arc GPU\n2026年の実力",
+      "caption_preview": "【最新映像機材ニュース】\n\nIntelが2022年に投入したArc GPUシリーズ。当初はドライバの不安定さやパフォーマンス面で厳しい評価を受けたが、2026年現在、度重なるドライバ改善とBattlemage世代の登場で状況は大きく変化。Engadgetが現時点での購入価値を検証している。\n\n■ 注目ポイント\n・初代Alchemist世代の課題だったドライバ安定性が大幅改善\n・AV1エンコード対応",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-11-29.jpg",
+      "bgs_used": [
+        "news_bg/2026-11-29-172745.jpg"
+      ],
+      "ig_media_id": "17953869552344924",
+      "fb_post_id": "1120701334458496_122135616351301053",
+      "source_url": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/",
+      "source": "Engadget"
     }
   ]
 }
