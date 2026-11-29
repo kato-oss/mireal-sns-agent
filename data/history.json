@@ -9873,6 +9873,26 @@
       "fb_post_id": "1120701334458496_122135645481301053",
       "source_url": "https://www.engadget.com/2326083/how-to-monitor-car-performance-with-carplay/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-11-29T18:28:20Z",
+      "date": "2026-11-30",
+      "weekday": "月",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Seven full-frame autofocus primes under $400, compared",
+      "template": "T_listicle",
+      "heading_image": "4万円以下で買える\nAF単焦点を徹底比較",
+      "caption_preview": "【最新映像機材ニュース】\n\nProVideoCoalitionが、400ドル(約6万円)以下で買えるフルサイズ対応AF単焦点レンズ7本を一斉比較。14mmから85mmまでの焦点距離をカバーし、Sony E / Nikon Z / Canon RF / Lマウントに対応した製品が俎上に載せられています。\n\n■ 注目ポイント\n・サードパーティ製を中心に、14mm超広角から85mm中望遠までの7本を網羅",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-11-29.jpg",
+      "bgs_used": [
+        "news_bg/2026-11-30-032805.jpg"
+      ],
+      "ig_media_id": "17952808686358369",
+      "fb_post_id": "1120701334458496_122135665029301053",
+      "source_url": "https://www.provideocoalition.com/full-frame-primes-under-400/",
+      "source": "ProVideoCoalition"
     }
   ]
 }
