@@ -9853,6 +9853,26 @@
       "fb_post_id": "1120701334458496_122135616351301053",
       "source_url": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-11-29T14:50:41Z",
+      "date": "2026-11-29",
+      "weekday": "日",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Monitoring your car's performance with CarPlay is easier tha",
+      "template": "T_overlay",
+      "heading_image": "CarPlayで\n車両データを可視化",
+      "caption_preview": "【最新ガジェットニュース】\n\nEngadgetがCarPlayを使った車両パフォーマンス監視のガイドを公開。思っている以上にCarPlayは車の情報を表示でき、運転席から様々なデータをトラッキング可能だという。\n\n■ 注目ポイント\n・CarPlay対応アプリ経由でエンジン回転数、燃費、加速データ等を確認可能\n・OBD-IIアダプタ(Bluetooth/Wi-Fi接続)を車両に接続することで詳細な診",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-11-29.jpg",
+      "bgs_used": [
+        "news_bg/2026-11-29-235026.jpg"
+      ],
+      "ig_media_id": "18123316949016805",
+      "fb_post_id": "1120701334458496_122135645481301053",
+      "source_url": "https://www.engadget.com/2326083/how-to-monitor-car-performance-with-carplay/",
+      "source": "Engadget"
     }
   ]
 }
