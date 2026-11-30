@@ -9893,6 +9893,26 @@
       "fb_post_id": "1120701334458496_122135665029301053",
       "source_url": "https://www.provideocoalition.com/full-frame-primes-under-400/",
       "source": "ProVideoCoalition"
+    },
+    {
+      "timestamp": "2026-11-30T09:38:08Z",
+      "date": "2026-11-30",
+      "weekday": "月",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Manfrotto 75mm Short Half Ball Adapter",
+      "template": "T_overlay",
+      "heading_image": "75mmボウルに\nフラットヘッド搭載",
+      "caption_preview": "【最新映像機材ニュース】\n\nManfrottoが「75mm Short Half Ball Adapter」を発表。75mmボウル三脚にフラットベースのフルードヘッドをマウントできる、薄型のハーフボールアダプターです。\n\n■ 注目ポイント\n・75mmフラットベースヘッドを75mmボウル三脚に搭載可能\n・Manfrotto 529B Hi-Hat（別売アダプター319併用）にも対応\n・MVH502X",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-11-30.jpg",
+      "bgs_used": [
+        "news_bg/2026-11-30-183752.jpg"
+      ],
+      "ig_media_id": "17956807281341114",
+      "fb_post_id": "1120701334458496_122135720733301053",
+      "source_url": "https://www.newsshooter.com/2026/11/29/manfrotto-75mm-short-half-ball-adapter/",
+      "source": "Newsshooter"
     }
   ]
 }
