@@ -9971,6 +9971,26 @@
       ],
       "ig_media_id": "18129541316487842",
       "fb_post_id": "1120701334458496_122135842959301053"
+    },
+    {
+      "timestamp": "2026-12-01T17:11:43Z",
+      "date": "2026-12-02",
+      "weekday": "水",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Sculpting Rhythm and Resilience: Editing 'Travis Barker: Lou",
+      "template": "T_softbg",
+      "heading_image": "二重時間軸で\n人生を編む編集術",
+      "caption_preview": "【最新映像機材ニュース】\n\nBlink-182のドラマー Travis Barker のドキュメンタリー『Louder Than Fear』の編集プロセスが公開。共同監督兼編集者の Justin Krook と ACE 所属エディター Tchavdar Georgiev が、二重時間軸ナラティブをどう組み立てたかを語る。\n\n■ 注目ポイント\n・パンクドラマーの栄光と2008年の飛行機事故からの生還",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-01.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-02-021122.jpg"
+      ],
+      "ig_media_id": "18424439308081617",
+      "fb_post_id": "1120701334458496_122135880423301053",
+      "source_url": "https://nofilmschool.com/travis-barker-documentary",
+      "source": "NoFilmSchool"
     }
   ]
 }
