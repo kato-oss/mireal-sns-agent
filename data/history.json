@@ -9953,6 +9953,24 @@
       "fb_post_id": "1120701334458496_122135787417301053",
       "source_url": "https://www.newsshooter.com/2026/11/30/alvins-cables-creativity-camera-top-handle-camera-handle-extension-set/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-01T11:39:58Z",
+      "date": "2026-12-01",
+      "weekday": "火",
+      "week_num": 1,
+      "pillar": "A",
+      "format": "F1",
+      "theme": "「動画制作で2週間待たされる本当の理由」",
+      "template": "T_listicle",
+      "heading_image": "動画制作で2週間\n待たされる本当の理由",
+      "caption_preview": "「動画をお願いしたら、納品まで2週間かかると言われた」\nこれ、中小企業の現場で本当によく聞く話です。\n\nでも、2週間の内訳をちゃんと見たことはありますか?\n実は「撮影」や「編集」そのものに2週間かかっているわけではありません。\n\n私たちMIREALが現場で見てきた、納期が長くなる本当の理由は5つあります。\n\n1. ヒアリング〜見積もりで3〜5日\n 担当者とのメール往復で時間が溶けます。\n\n2. 撮",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-01.jpg",
+      "bgs_used": [
+        "bg-071.jpg"
+      ],
+      "ig_media_id": "18129541316487842",
+      "fb_post_id": "1120701334458496_122135842959301053"
     }
   ]
 }
