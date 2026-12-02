@@ -10011,6 +10011,26 @@
       "fb_post_id": "1120701334458496_122135910891301053",
       "source_url": "https://www.newsshooter.com/2026/12/01/feelworld-p7xl-7-on-camera-monitor-with-built-in-battery/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-02T07:30:43Z",
+      "date": "2026-12-02",
+      "weekday": "水",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: The Godox IT32R is a new take on one of our favorite flashes",
+      "template": "T_overlay",
+      "heading_image": "Godox IT32R\n新登場",
+      "caption_preview": "【最新映像機材ニュース】\n\nGodoxが新型フラッシュ「IT32R」を発表。同社で人気の高いiT30シリーズをベースに、ラウンドヘッド(丸型発光部)を採用した新バリエーションとなる。マグネット式トリガーシステムは従来通り継承。\n\n■ 注目ポイント\n・小型軽量のオンカメラフラッシュに丸型ヘッドを搭載\n・マグネット式トリガー方式でアクセサリー装着が容易\n・ラウンド発光によりムラの少ない自然な配光が期待",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-02.jpg",
+      "bgs_used": [
+        "bg-053.jpg"
+      ],
+      "ig_media_id": "18085124759418840",
+      "fb_post_id": "1120701334458496_122135934171301053",
+      "source_url": "https://www.dpreview.com/news/godox-it32r-announcement/",
+      "source": "DPReview"
     }
   ]
 }
