@@ -9991,6 +9991,26 @@
       "fb_post_id": "1120701334458496_122135880423301053",
       "source_url": "https://nofilmschool.com/travis-barker-documentary",
       "source": "NoFilmSchool"
+    },
+    {
+      "timestamp": "2026-12-02T00:49:33Z",
+      "date": "2026-12-02",
+      "weekday": "水",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: FEELWORLD P7XL 7″ On-Camera Monitor with built-in battery",
+      "template": "T_overlay",
+      "heading_image": "バッテリー内蔵\n7型モニター登場",
+      "caption_preview": "【最新映像機材ニュース】\n\nFEELWORLDから7インチのオンカメラモニター「P7XL」が登場。最大の特徴は本体にバッテリーを内蔵している点で、NP-FやLP-E6などの外付けバッテリーを装着せずに単体で起動できる設計です。\n\n■ 注目ポイント\n・7インチ大型ディスプレイをコンパクトなリグに統合\n・バッテリー内蔵で外付け電源・プレートが不要\n・配線・装着の手間を減らしシンプルな運用が可能\n\n■ ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-02.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-02-094917.jpg"
+      ],
+      "ig_media_id": "18427529971153910",
+      "fb_post_id": "1120701334458496_122135910891301053",
+      "source_url": "https://www.newsshooter.com/2026/12/01/feelworld-p7xl-7-on-camera-monitor-with-built-in-battery/",
+      "source": "Newsshooter"
     }
   ]
 }
