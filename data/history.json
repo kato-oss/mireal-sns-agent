@@ -10031,6 +10031,32 @@
       "fb_post_id": "1120701334458496_122135934171301053",
       "source_url": "https://www.dpreview.com/news/godox-it32r-announcement/",
       "source": "DPReview"
+    },
+    {
+      "timestamp": "2026-12-02T18:05:45Z",
+      "date": "2026-12-03",
+      "weekday": "木",
+      "week_num": 1,
+      "pillar": "B",
+      "format": "F2",
+      "theme": "「¥98,000に含まれるもの全部」",
+      "template": "T_campaign",
+      "heading_image": "動画制作、全部込みで¥98,000だけ",
+      "caption_preview": "「見積もりを取ったら、オプションで倍になった」\n\n動画制作でよく聞く話です。\n\nMIREALのONE DAY PROMOTIONは、¥98,000(税別)にすべて含まれています。\n\n【¥98,000に入っているもの】\n・企画と構成の打ち合わせ\n・1日の撮影(カメラマン1名)\n・編集作業\n・BGM・テロップ・簡単なアニメーション\n・修正1回\n・納品データ(MP4)\n・全国47都道府県への出張費\n\n【",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-02.jpg",
+      "bgs_used": [
+        "bg-059.jpg",
+        "bg-045.jpg",
+        "bg-019.jpg",
+        "bg-018.jpg",
+        "bg-035.jpg",
+        "bg-028.jpg",
+        "bg-078.jpg",
+        "bg-011.jpg",
+        "bg-025.jpg"
+      ],
+      "ig_media_id": "17969927475212995",
+      "fb_post_id": "1120701334458496_122135985531301053"
     }
   ]
 }
