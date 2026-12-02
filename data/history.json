@@ -10057,6 +10057,26 @@
       ],
       "ig_media_id": "17969927475212995",
       "fb_post_id": "1120701334458496_122135985531301053"
+    },
+    {
+      "timestamp": "2026-12-02T22:32:33Z",
+      "date": "2026-12-03",
+      "weekday": "木",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Flock cuts over a quarter of its workforce after many cities",
+      "template": "T_overlay",
+      "heading_image": "Flock\n全従業員25%超を削減",
+      "caption_preview": "【最新映像機材ニュース】\n\n米国の監視カメラ大手Flock Safetyが、全従業員の25%超にあたる大規模な人員削減を実施したと報じられた。ナンバープレート自動読取(ALPR)カメラを全米の自治体・警察に提供してきた同社だが、プライバシー侵害への批判を受けて複数の都市が契約を打ち切っている。\n\n■ 注目ポイント\n・従業員の約4分の1超をレイオフ\n・「過去1年は創業以来最も厳しい」と経営陣がコメン",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-02.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-03-073220.jpg"
+      ],
+      "ig_media_id": "18097879745693803",
+      "fb_post_id": "1120701334458496_122136000627301053",
+      "source_url": "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/",
+      "source": "Engadget"
     }
   ]
 }
