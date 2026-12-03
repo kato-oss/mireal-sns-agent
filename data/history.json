@@ -10077,6 +10077,26 @@
       "fb_post_id": "1120701334458496_122136000627301053",
       "source_url": "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-03T05:59:33Z",
+      "date": "2026-12-03",
+      "weekday": "木",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: SmallRig accessories for the Nikon Z70",
+      "template": "T_overlay",
+      "heading_image": "Z70用\nSmallRig発表",
+      "caption_preview": "【最新映像機材ニュース】\n\nSmallRigがNikon Z70向けの新アクセサリー3製品を発表。ケージ、Lグリップ、縦位置バッテリーグリップのラインナップで、Z70を使うシューターに向けた本格的な拡張オプションが揃った。\n\n■ 注目ポイント\n・Hawklock Cage for Nikon Z70 (6130) - 59.99USD。3点ロック構造とパッド保護で、ねじれやキズを防止\n・L-Sha",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-03.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-03-145917.jpg"
+      ],
+      "ig_media_id": "17912197200329709",
+      "fb_post_id": "1120701334458496_122136024795301053",
+      "source_url": "https://www.newsshooter.com/2026/12/02/smallrig-accessories-for-the-nikon-z70/",
+      "source": "Newsshooter"
     }
   ]
 }
