@@ -10097,6 +10097,26 @@
       "fb_post_id": "1120701334458496_122136024795301053",
       "source_url": "https://www.newsshooter.com/2026/12/02/smallrig-accessories-for-the-nikon-z70/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-03T12:14:26Z",
+      "date": "2026-12-03",
+      "weekday": "木",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Nikon NIKKOR Z DX 8-16mm f/2.8 VR in Development – Constant ",
+      "template": "T_overlay",
+      "heading_image": "Nikon 8-16mm\nF2.8開発発表",
+      "caption_preview": "【最新映像機材ニュース】\n\nNikonがZ70と同日(2026年12月3日)に、NIKKOR Z DX 8-16mm f/2.8 VR の開発発表を行いました。Zマウント APS-C(DX)機専用の超広角ズームで、フルサイズ換算12-24mm相当の画角をカバーします。\n\n■ 注目ポイント\n・APS-C Zマウント用の超広角ズーム (換算12-24mm相当)\n・ズーム全域で開放F2.8の定常絞り\n・",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-03.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-03-211408.jpg"
+      ],
+      "ig_media_id": "18102045845441036",
+      "fb_post_id": "1120701334458496_122136050337301053",
+      "source_url": "https://www.cined.com/nikon-nikkor-z-dx-8-16mm-f-2-8-vr-in-development-constant-f-2-8-ultra-wide-zoom-for-aps-c/",
+      "source": "CineD"
     }
   ]
 }
