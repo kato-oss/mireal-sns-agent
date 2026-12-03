@@ -10117,6 +10117,24 @@
       "fb_post_id": "1120701334458496_122136050337301053",
       "source_url": "https://www.cined.com/nikon-nikkor-z-dx-8-16mm-f-2-8-vr-in-development-constant-f-2-8-ultra-wide-zoom-for-aps-c/",
       "source": "CineD"
+    },
+    {
+      "timestamp": "2026-12-03T22:04:08Z",
+      "date": "2026-12-04",
+      "weekday": "金",
+      "week_num": 1,
+      "pillar": "C",
+      "format": "F5",
+      "theme": "「町の整骨院、Instagram用動画を作った話」",
+      "template": "T_overlay",
+      "heading_image": "町の整骨院が\n動画を出した話",
+      "caption_preview": "「ホームページはあるけど、Instagramで動画が出せない」\n\n今日は、よくあるご相談を元にした仮想ケースのお話です。\n\n【相談者】\n郊外の町にある整骨院。院長1人、スタッフ2人。開業5年目。\n\n【課題】\n・近所に新しい整骨院ができて、新規予約が月15件ほど減った\n・Instagramのアカウントはあるが、写真ばかりで動きがない\n・動画を作りたいが、見積もりを取ったら40万円と言われて止まった\n",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-03.jpg",
+      "bgs_used": [
+        "bg-092.jpg"
+      ],
+      "ig_media_id": "18017289006002278",
+      "fb_post_id": "1120701334458496_122136094995301053"
     }
   ]
 }
