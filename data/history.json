@@ -10193,6 +10193,24 @@
       ],
       "ig_media_id": "17915352759668042",
       "fb_post_id": "1120701334458496_122136146505301053"
+    },
+    {
+      "timestamp": "2026-12-04T13:56:10Z",
+      "date": "2026-12-04",
+      "weekday": "金",
+      "week_num": 1,
+      "pillar": "R",
+      "format": "RECRUIT",
+      "theme": "クリエイター募集 - ディレクター/カメラマン/編集者/モーショングラファー",
+      "template": "T_overlay",
+      "heading_image": "映像クリエイター\n募集",
+      "caption_preview": "【映像クリエイター募集】\n\nMIREALでは下記ポジションを募集しています。\n\n■ 今週フォーカスの職種\n・カメラマン\n・動画編集者\n（ディレクター／モーショングラファーも通年募集中）\n\n■ 働き方\n・案件単位での参加\n・フルリモートOK（編集職）\n・副業OK\n・全国の案件あり\n\n■ 条件\n・報酬は案件ごとに事前提示\n・現場または納品経験1本以上\n・連絡レスポンスが早い方歓迎\n\n気になった方はフォ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-04.jpg",
+      "bgs_used": [
+        "bg-019.jpg"
+      ],
+      "ig_media_id": "17896718691619788",
+      "fb_post_id": "1120701334458496_122136164769301053"
     }
   ]
 }
