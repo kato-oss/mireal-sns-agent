@@ -10211,6 +10211,26 @@
       ],
       "ig_media_id": "17896718691619788",
       "fb_post_id": "1120701334458496_122136164769301053"
+    },
+    {
+      "timestamp": "2026-12-04T18:40:02Z",
+      "date": "2026-12-05",
+      "weekday": "土",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Neural4D previews N4D 3.0, plans readable 3D lettering",
+      "template": "T_overlay",
+      "heading_image": "N4D 3.0\nプレビュー公開",
+      "caption_preview": "【最新映像機材ニュース】\n\nAI 3Dジェネレーター「Neural4D」が次期バージョン N4D 3.0 のプレビューを公開。これまでAI 3D生成の弱点だった「読める3Dレタリング」への対応を予告し、高解像度スカルプトやステップバイステップのリファインも計画中。\n\n■ 注目ポイント\n・読めるテキスト(3Dレタリング)生成への対応を予定\n・4K³ (4096³ボクセル級) のハイレゾスカルプティン",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-04.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-05-033944.jpg"
+      ],
+      "ig_media_id": "18111730055218122",
+      "fb_post_id": "1120701334458496_122136185637301053",
+      "source_url": "https://www.provideocoalition.com/neural4d-n4d-3-0-ai-3d-generator/",
+      "source": "ProVideoCoalition"
     }
   ]
 }
