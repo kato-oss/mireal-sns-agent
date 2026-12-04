@@ -10175,6 +10175,24 @@
       "fb_post_id": "1120701334458496_122136119907301053",
       "source_url": "https://www.dpreview.com/opinion/does-the-nikon-z70-show-that-the-x-t6-could-have-been-more-ambitious/",
       "source": "DPReview"
+    },
+    {
+      "timestamp": "2026-12-04T11:30:55Z",
+      "date": "2026-12-04",
+      "weekday": "金",
+      "week_num": 1,
+      "pillar": "C",
+      "format": "F5",
+      "theme": "「町の整骨院、Instagram用動画を作った話」",
+      "template": "T_overlay",
+      "heading_image": "町の整骨院が\n1日で動画を作った話",
+      "caption_preview": "「うちみたいな小さな整骨院に、動画なんて必要?」\n\n地域密着で営業している、ある整骨院からのご相談でした。\n\n【課題】\nInstagramは開設したものの、写真投稿だけでは施術の雰囲気が伝わらない。問い合わせは月に2〜3件。近所の人にも「何をしている院なのか分からない」と言われる始末。\n\n外注の見積もりを3社から取ったら、どこも40〜80万円。「それはさすがに出せない」と、動画は諦めかけていたそう",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-04.jpg",
+      "bgs_used": [
+        "bg-080.jpg"
+      ],
+      "ig_media_id": "17915352759668042",
+      "fb_post_id": "1120701334458496_122136146505301053"
     }
   ]
 }
