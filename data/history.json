@@ -10155,6 +10155,26 @@
       "fb_post_id": "1120701334458496_122136106275301053",
       "source_url": "https://www.newsshooter.com/2026/12/03/tilta-nucleus-m-to-nucleus-m-ii-ultimate-kit-trade-in-deal/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-04T06:39:48Z",
+      "date": "2026-12-04",
+      "weekday": "金",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Does the Nikon Z70 show that the X-T6 could have been more a",
+      "template": "T_softbg",
+      "heading_image": "Z70が突きつけた\n'攻め'の問い",
+      "caption_preview": "【最新映像機材ニュース】\n\nDPReviewが興味深いオピニオン記事を公開。Nikon Z70の意欲的なスペックを踏まえ、「FUJIFILM X-T6はもっと野心的な機種になり得たのではないか」という議論を展開している。\n\n■ 注目ポイント\n・Nikon Z70はAPS-Cながら連写・AF・動画性能で高い水準を実現\n・X-T6は堅実な正常進化版だが、仕様面でZ70に見劣りする部分も\n・「より高速な",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-04.jpg",
+      "bgs_used": [
+        "bg-069.jpg"
+      ],
+      "ig_media_id": "18118342985166297",
+      "fb_post_id": "1120701334458496_122136119907301053",
+      "source_url": "https://www.dpreview.com/opinion/does-the-nikon-z70-show-that-the-x-t6-could-have-been-more-ambitious/",
+      "source": "DPReview"
     }
   ]
 }
