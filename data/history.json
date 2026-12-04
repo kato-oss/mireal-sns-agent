@@ -10135,6 +10135,26 @@
       ],
       "ig_media_id": "18017289006002278",
       "fb_post_id": "1120701334458496_122136094995301053"
+    },
+    {
+      "timestamp": "2026-12-04T01:56:29Z",
+      "date": "2026-12-04",
+      "weekday": "金",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Tilta Nucleus-M to Nucleus-M II Ultimate Kit Trade-In Deal",
+      "template": "T_overlay",
+      "heading_image": "Tilta 下取りで\n最大$499還元",
+      "caption_preview": "【最新映像機材ニュース】\n\nTiltaが人気ワイヤレスフォローフォーカス「Nucleus-M」から新世代「Nucleus-M II Ultimate Kit」への下取りキャンペーンを開始。旧モデルのFull Kitで最大$499 USD、FIZ Kitで最大$299 USDのクレジットが得られる。\n\n■ 注目ポイント\n・対象: Nucleus-M Full Kit → 最大$499 USDバック\n",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-04.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-04-105611.jpg"
+      ],
+      "ig_media_id": "17889207999625133",
+      "fb_post_id": "1120701334458496_122136106275301053",
+      "source_url": "https://www.newsshooter.com/2026/12/03/tilta-nucleus-m-to-nucleus-m-ii-ultimate-kit-trade-in-deal/",
+      "source": "Newsshooter"
     }
   ]
 }
