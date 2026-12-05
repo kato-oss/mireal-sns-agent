@@ -10267,6 +10267,26 @@
       "fb_post_id": "1120701334458496_122136245793301053",
       "source_url": "https://www.newsshooter.com/2026/12/04/kondor-blue-mini-mic-mount/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-05T14:59:26Z",
+      "date": "2026-12-05",
+      "weekday": "土",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: This tool lets you know if your local police department uses",
+      "template": "T_overlay",
+      "heading_image": "警察のAI監視カメラ\n導入状況を可視化",
+      "caption_preview": "【最新映像機材ニュース】\n\n米国で急速に普及するAIナンバープレート認識カメラ「Flock Safety」について、自分の地域の警察が導入しているか確認できる無料のクラウドソース型データベースが話題になっています。ロケ撮影やドキュメンタリー制作でも無視できない、都市部の監視インフラの実態を可視化するツールです。\n\n■ 注目ポイント\n・DeFlockやEFFのAtlas of Surveillanc",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-05.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-05-235859.jpg"
+      ],
+      "ig_media_id": "17878648572638712",
+      "fb_post_id": "1120701334458496_122136275121301053",
+      "source_url": "https://www.engadget.com/2331633/tool-know-of-local-police-uses-flock-cameras/",
+      "source": "Engadget"
     }
   ]
 }
