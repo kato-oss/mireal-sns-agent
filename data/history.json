@@ -10247,6 +10247,26 @@
       "bgs_used": [],
       "ig_media_id": "17914862376306799",
       "fb_post_id": "1120701334458496_122136230847301053"
+    },
+    {
+      "timestamp": "2026-12-05T08:54:01Z",
+      "date": "2026-12-05",
+      "weekday": "土",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Kondor Blue Mini Mic Mount",
+      "template": "T_overlay",
+      "heading_image": "Kondor Blue\nMini Mic Mount",
+      "caption_preview": "【最新映像機材ニュース】\n\nKondor Blueから、ショットガンマイクを柔軟にリギングできる「Mini Mic Mount」が登場。小型ながら、カメラケージやロッドに対して自由な位置決めを可能にするアクセサリです。\n\n■ 注目ポイント\n・歯型デザインのシリコングリップパッドでマイクをしっかり保持\n・グリップ内に設けたエアポケット構造で振動を減衰\n・アルミフレームとマイク本体の直接接触を回避\n・",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-05.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-05-175347.jpg"
+      ],
+      "ig_media_id": "18224004337342672",
+      "fb_post_id": "1120701334458496_122136245793301053",
+      "source_url": "https://www.newsshooter.com/2026/12/04/kondor-blue-mini-mic-mount/",
+      "source": "Newsshooter"
     }
   ]
 }
