@@ -10327,6 +10327,26 @@
       "fb_post_id": "1120701334458496_122136377109301053",
       "source_url": "https://www.engadget.com/2333625/check-old-kindle-for-updates/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-06T18:30:08Z",
+      "date": "2026-12-07",
+      "weekday": "月",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: 3 ways you can put an old monitor to good use",
+      "template": "T_listicle",
+      "heading_image": "古いモニターを\n活かす活用術",
+      "caption_preview": "【最新映像機材ニュース】\n\nEngadgetが、使わなくなった古いモニターを有効活用する3つの方法を紹介。電子廃棄物を減らしつつ、作業効率アップにもつながる実用的な提案です。\n\n■ 注目ポイント\n・セカンドスクリーンとして編集作業のタイムライン拡張やリファレンス表示に活用\n・リビングやキッチンのデジタルサイネージ/フォトフレーム化\n・Raspberry Pi等と組み合わせたダッシュボードやステータ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-06.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-07-032951.jpg"
+      ],
+      "ig_media_id": "18131301835859852",
+      "fb_post_id": "1120701334458496_122136390513301053",
+      "source_url": "https://www.engadget.com/2333877/good-uses-for-old-monitor/",
+      "source": "Engadget"
     }
   ]
 }
