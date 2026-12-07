@@ -10387,6 +10387,26 @@
       "fb_post_id": "1120701334458496_122136493545301053",
       "source_url": "https://nofilmschool.com/yongnuo-18mm-f-2-8-df-vcm-lens",
       "source": "NoFilmSchool"
+    },
+    {
+      "timestamp": "2026-12-07T23:32:14Z",
+      "date": "2026-12-08",
+      "weekday": "火",
+      "week_num": 2,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: The Stellar Winners of the 2026 Northern Lights Photographer",
+      "template": "T_softbg",
+      "heading_image": "夜空を切り取る\n世界の眼差し",
+      "caption_preview": "【最新映像機材ニュース】\n\nCapture the Atlas が主催する「Northern Lights Photographer of the Year 2026」第9回の受賞作が発表。世界各地で撮影された息を呑むオーロラ写真が一堂に並び、天体・風景撮影のトレンドを示す指標として注目を集めています。\n\n■ 注目ポイント\n・アイスランド/ノルウェー/カナダ/NZ など多拠点からの入選作\n・高感度",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-07.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-08-083157.jpg"
+      ],
+      "ig_media_id": "17938921614224440",
+      "fb_post_id": "1120701334458496_122136512361301053",
+      "source_url": "https://petapixel.com/2026/12/07/the-stellar-winners-of-the-2026-northern-lights-photographer-of-the-year/",
+      "source": "PetaPixel"
     }
   ]
 }
