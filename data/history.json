@@ -10407,6 +10407,32 @@
       "fb_post_id": "1120701334458496_122136512361301053",
       "source_url": "https://petapixel.com/2026/12/07/the-stellar-winners-of-the-2026-northern-lights-photographer-of-the-year/",
       "source": "PetaPixel"
+    },
+    {
+      "timestamp": "2026-12-08T08:06:14Z",
+      "date": "2026-12-08",
+      "weekday": "火",
+      "week_num": 2,
+      "pillar": "A",
+      "format": "F2",
+      "theme": "「即日納品って、本当に？」",
+      "template": "T_campaign",
+      "heading_image": "企画から納品まで1日で完結",
+      "caption_preview": "「即日納品って、本当に?」\nよく聞かれる質問です。\n\n答えは、本当です。\nただし、仕組みがあります。\n\n私たちのONE DAY PROMOTIONは、\n朝9時から撮影スタート、\n昼過ぎには撮影完了、\n夕方には初稿が上がり、\n翌営業日には最終データをお渡しする。\n\nこの流れを前提に、\n企画から納品までを1日で完結できるよう\n最初から設計しています。\n\n通常の動画制作は2〜4週間。\n理由は、撮影日と編",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-08.jpg",
+      "bgs_used": [
+        "bg-031.jpg",
+        "bg-095.jpg",
+        "bg-037.jpg",
+        "bg-094.jpg",
+        "bg-042.jpg",
+        "bg-069.jpg",
+        "bg-029.jpg",
+        "bg-048.jpg",
+        "bg-039.jpg"
+      ],
+      "ig_media_id": "18171096919525222",
+      "fb_post_id": "1120701334458496_122136549771301053"
     }
   ]
 }
