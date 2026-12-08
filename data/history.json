@@ -10453,6 +10453,26 @@
       "fb_post_id": "1120701334458496_122136563799301053",
       "source_url": "https://www.cined.com/deity-sidus-tc-sync-1-9-released-overlapping-audio-tracks-6k-and-8k-xml-presets-and-improved-timecode-reading/",
       "source": "CineD"
+    },
+    {
+      "timestamp": "2026-12-08T17:32:38Z",
+      "date": "2026-12-09",
+      "weekday": "水",
+      "week_num": 2,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Another Fun Ultra-Wide Fisheye Lens is Here for Your Favorit",
+      "template": "T_overlay",
+      "heading_image": "手頃に遊べる\n超広角フィッシュアイ",
+      "caption_preview": "【最新映像機材ニュース】\n\nAPS-Cミラーレス向けの新しい超広角フィッシュアイレンズ「SG Image 7.5mm F2.8 Fisheye」が登場。写真・動画ハイブリッド制作で、カバンに1本忍ばせておきたい遊び心あるレンズです。\n\n■ 注目ポイント\n・焦点距離7.5mm / 開放F2.8の明るさ\n・APS-C対応(Sony E, Fuji X, Nikon Z, Canon RF, M4/3等",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-08.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-09-023222.jpg"
+      ],
+      "ig_media_id": "18113600162219124",
+      "fb_post_id": "1120701334458496_122136590307301053",
+      "source_url": "https://nofilmschool.com/sg-image-7-5mm-f-2-8-fisheye-lens-2678659961",
+      "source": "NoFilmSchool"
     }
   ]
 }
