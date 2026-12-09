@@ -10511,6 +10511,26 @@
       "fb_post_id": "1120701334458496_122136674229301053",
       "source_url": "https://www.cined.com/hollyland-solidcom-se-2-launched-1-9ghz-dect-up-to-eight-users-and-swappable-batteries/",
       "source": "CineD"
+    },
+    {
+      "timestamp": "2026-12-09T19:47:50Z",
+      "date": "2026-12-10",
+      "weekday": "木",
+      "week_num": 2,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Rivian owners can start using the Point to Point assisted dr",
+      "template": "T_overlay",
+      "heading_image": "Rivianが自動運転\n支援を本格展開",
+      "caption_preview": "【最新モビリティニュース】\n\nRivianが運転支援システム「Point to Point」を早ければ来週からオーナー向けに展開開始。あわせてUber向けに開発中のロボタクシーも初公開された。\n\n■ 注目ポイント\n・Point to Point は高速道路など特定区間でハンズフリー運転を可能にする支援システム\n・Rivianオーナーに段階的ロールアウト、来週から利用開始の見込み\n・Uberとの提携",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-09.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-10-044731.jpg"
+      ],
+      "ig_media_id": "18128634209291869",
+      "fb_post_id": "1120701334458496_122136739893301053",
+      "source_url": "https://www.engadget.com/2341192/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week/",
+      "source": "Engadget"
     }
   ]
 }
