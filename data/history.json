@@ -10473,6 +10473,24 @@
       "fb_post_id": "1120701334458496_122136590307301053",
       "source_url": "https://nofilmschool.com/sg-image-7-5mm-f-2-8-fisheye-lens-2678659961",
       "source": "NoFilmSchool"
+    },
+    {
+      "timestamp": "2026-12-09T07:35:35Z",
+      "date": "2026-12-09",
+      "weekday": "水",
+      "week_num": 2,
+      "pillar": "C",
+      "format": "F5",
+      "theme": "「採用動画、応募率が変わった話」",
+      "template": "T_overlay",
+      "heading_image": "採用動画で\n応募率が変わった",
+      "caption_preview": "「求人媒体に載せているのに、応募が来ない」\n\n中小企業の採用担当者から、いちばん多く聞く声です。\n\n写真と文章だけの求人ページ。\n条件は悪くないのに、スクロールで流される。\n\nある製造業のケース(仮想)。\n従業員30名の町工場。\n半年間、応募ゼロが続いていた求人に、30秒の採用動画を1本追加。\n\n映したのは3つだけ。\n・工場で働く現場の様子\n・先輩社員が語る「入って良かったこと」\n・社長の一言メッ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-09.jpg",
+      "bgs_used": [
+        "bg-018.jpg"
+      ],
+      "ig_media_id": "18000008598063161",
+      "fb_post_id": "1120701334458496_122136648525301053"
     }
   ]
 }
