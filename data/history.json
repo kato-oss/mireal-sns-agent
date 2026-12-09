@@ -10491,6 +10491,26 @@
       ],
       "ig_media_id": "18000008598063161",
       "fb_post_id": "1120701334458496_122136648525301053"
+    },
+    {
+      "timestamp": "2026-12-09T12:29:40Z",
+      "date": "2026-12-09",
+      "weekday": "水",
+      "week_num": 2,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Hollyland Solidcom SE 2 Launched – 1.9GHz DECT, Up to Eight ",
+      "template": "T_overlay",
+      "heading_image": "Solidcom SE 2\n発表",
+      "caption_preview": "【最新映像機材ニュース】\n\nHollylandがワイヤレスインカム「Solidcom SE 2」を発表。従来SEシリーズで混雑しがちだった2.4GHz帯から1.9GHz DECT帯へ移行し、マスター1台＋リモート最大7台の計8名まで同時通話に対応。片耳タイプのフルデュプレックス仕様で、小〜中規模クルー向けの定番構成になりそうです。\n\n■ 注目ポイント\n・2.4GHz混雑を回避する1.9GHz DE",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-09.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-09-212924.jpg"
+      ],
+      "ig_media_id": "17870325654679012",
+      "fb_post_id": "1120701334458496_122136674229301053",
+      "source_url": "https://www.cined.com/hollyland-solidcom-se-2-launched-1-9ghz-dect-up-to-eight-users-and-swappable-batteries/",
+      "source": "CineD"
     }
   ]
 }
