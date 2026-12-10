@@ -10531,6 +10531,26 @@
       "fb_post_id": "1120701334458496_122136739893301053",
       "source_url": "https://www.engadget.com/2341192/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-10T00:32:46Z",
+      "date": "2026-12-10",
+      "weekday": "木",
+      "week_num": 2,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: OSEE Mega 15S4 Horizontal/Vertical Multiview Production Moni",
+      "template": "T_overlay",
+      "heading_image": "OSEE Mega 15S4\n登場",
+      "caption_preview": "【最新映像機材ニュース】\n\nOSEEから新型プロダクションモニター「Mega 15S4」が発売。既存の22S4をコンパクト化した15.4インチモデルで、マルチ入力表示とオンボード監視機能を継承しつつ、横置き/縦置き両対応という柔軟性を備えた一台。\n\n■ 注目ポイント\n・15.4インチ IPSパネル、輝度1,500nit で屋外現場でも視認性を確保\n・10-bitカラー表示、3D LUT 読み込みに",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-10.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-10-093229.jpg"
+      ],
+      "ig_media_id": "18072988718792302",
+      "fb_post_id": "1120701334458496_122136755883301053",
+      "source_url": "https://www.newsshooter.com/2026/12/09/osee-mega-15s4-horizontal-vertical-multiview-production-monitor/",
+      "source": "Newsshooter"
     }
   ]
 }
