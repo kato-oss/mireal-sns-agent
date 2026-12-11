@@ -10627,6 +10627,32 @@
       "fb_post_id": "1120701334458496_122136852801301053",
       "source_url": "https://www.dpreview.com/news/meikes-new-35mm-f1-2-gives-nikon-z-shooters-a-fast-prime-for-less/",
       "source": "DPReview"
+    },
+    {
+      "timestamp": "2026-12-11T11:59:07Z",
+      "date": "2026-12-11",
+      "weekday": "金",
+      "week_num": 2,
+      "pillar": "E",
+      "format": "F2",
+      "theme": "「47都道府県、全国対応」",
+      "template": "T_campaign",
+      "heading_image": "出張撮影エリア47都道府県",
+      "caption_preview": "「東京の会社ですよね?うちの地方まで来てくれるんですか?」\n\nお問い合わせでいちばん多い質問のひとつです。\n\n答えは、はい。\n私たちMIREALは、全国47都道府県、すべて出張撮影に対応しています。\n\n北海道の牧場でも、九州の商店街でも、離島の宿でも。\n現地まで機材を持って伺い、その日のうちに撮影〜編集〜納品まで完結させます。\n\n「地方だから動画制作は難しい」\n「近くに頼める会社がない」\n「東京ま",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-11.jpg",
+      "bgs_used": [
+        "bg-093.jpg",
+        "bg-038.jpg",
+        "bg-083.jpg",
+        "bg-066.jpg",
+        "bg-079.jpg",
+        "bg-001.jpg",
+        "bg-092.jpg",
+        "bg-064.jpg",
+        "bg-033.jpg"
+      ],
+      "ig_media_id": "18151963045603115",
+      "fb_post_id": "1120701334458496_122136892047301053"
     }
   ]
 }
