@@ -1,44 +1,48 @@
 # MIREAL SNS — Insights Summary
 
-_Last updated: 2026-12-10 UTC_
+_Last updated: 2026-12-11 UTC_
 
 ## Account
 
 | Platform | Followers | Reach (1d) | Profile views (1d) | Website clicks (1d) |
 |---|---|---|---|---|
-| **Instagram** @mireal_inc | 427 | 121 | 9 | 0 |
+| **Instagram** @mireal_inc | 426 | 128 | 9 | 2 |
 | **Facebook** MIREAL.Official | 2 | — | — | — |
 
 ## Recent Posts (last 30d)
 
 | Date | Pillar | Template | Reach | Likes | Saved | Comments | Shares |
 |---|---|---|---|---|---|---|---|
-| 2026-12-10 | N | T_overlay | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-11 | N | T_overlay | 2 | 0 | 0 | 0 | 0 |
+| 2026-12-11 | N | T_overlay | 1 | 0 | 0 | 0 | 0 |
+| 2026-12-11 | N | T_overlay | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-10 | N | T_overlay | 2 | 0 | 0 | 0 | 0 |
+| 2026-12-10 | N | T_overlay | 6 | 1 | 0 | 0 | 0 |
+| 2026-12-10 | D | T_tipcard | 5 | 1 | 0 | 0 | 0 |
 | 2026-12-09 | N | T_overlay | 7 | 1 | 0 | 0 | 0 |
-| 2026-12-09 | C | T_overlay | 7 | 1 | 0 | 0 | 0 |
-| 2026-12-09 | N | T_overlay | 4 | 1 | 0 | 0 | 0 |
+| 2026-12-09 | C | T_overlay | 16 | 1 | 0 | 0 | 0 |
+| 2026-12-09 | N | T_overlay | 5 | 1 | 0 | 0 | 0 |
 | 2026-12-08 | N | T_overlay | 7 | 1 | 0 | 0 | 0 |
 | 2026-12-08 | N | T_softbg | 6 | 1 | 0 | 0 | 0 |
-| 2026-12-08 | A | T_campaign | 11 | 2 | 0 | 0 | 0 |
+| 2026-12-08 | A | T_campaign | 13 | 2 | 0 | 0 | 0 |
 | 2026-12-08 | N | T_overlay | 7 | 1 | 0 | 0 | 0 |
-| 2026-12-07 | N | T_listicle | 5 | 0 | 0 | 0 | 0 |
-| 2026-12-07 | N | T_overlay | 7 | 1 | 0 | 0 | 0 |
-| 2026-12-06 | N | T_overlay | 9 | 0 | 0 | 0 | 0 |
-| 2026-12-06 | N | T_overlay | 7 | 1 | 0 | 0 | 0 |
+| 2026-12-07 | N | T_listicle | 6 | 1 | 0 | 0 | 0 |
+| 2026-12-07 | N | T_overlay | 8 | 1 | 0 | 0 | 0 |
+| 2026-12-06 | N | T_overlay | 10 | 0 | 0 | 0 | 0 |
+| 2026-12-06 | N | T_overlay | 8 | 2 | 0 | 0 | 0 |
 | 2026-12-05 | N | T_overlay | 11 | 2 | 0 | 0 | 0 |
 | 2026-12-05 | D | T_tipcard | 7 | 2 | 0 | 0 | 0 |
 | 2026-12-05 | N | T_overlay | 5 | 2 | 0 | 0 | 0 |
 | 2026-12-05 | N | T_overlay | 10 | 2 | 0 | 0 | 0 |
 | 2026-12-04 | C | T_overlay | 5 | 2 | 0 | 0 | 0 |
 | 2026-12-04 | N | T_overlay | 9 | 1 | 0 | 0 | 0 |
-| 2026-12-04 | N | T_softbg | 19 | 0 | 0 | 0 | 0 |
+| 2026-12-04 | N | T_softbg | 20 | 0 | 0 | 0 | 0 |
 | 2026-12-04 | C | T_overlay | 8 | 2 | 0 | 0 | 0 |
-| 2026-12-04 | R | T_overlay | 13 | 2 | 0 | 0 | 0 |
+| 2026-12-04 | R | T_overlay | 14 | 2 | 0 | 0 | 0 |
 | 2026-12-03 | B | T_campaign | 31 | 2 | 0 | 0 | 0 |
 | 2026-12-03 | N | T_overlay | 10 | 2 | 0 | 0 | 0 |
-| 2026-12-03 | N | T_overlay | 48 | 3 | 1 | 0 | 0 |
-| 2026-12-03 | N | T_overlay | 13 | 2 | 0 | 0 | 0 |
+| 2026-12-03 | N | T_overlay | 54 | 3 | 1 | 0 | 0 |
+| 2026-12-03 | N | T_overlay | 14 | 2 | 0 | 0 | 0 |
 | 2026-12-02 | N | T_softbg | 5 | 1 | 0 | 0 | 0 |
 | 2026-12-02 | N | T_overlay | 10 | 2 | 0 | 0 | 0 |
 | 2026-12-02 | N | T_overlay | 18 | 2 | 0 | 0 | 0 |
@@ -62,7 +66,7 @@ _Last updated: 2026-12-10 UTC_
 | 2026-11-26 | N | T_overlay | 6 | 2 | 0 | 0 | 0 |
 | 2026-11-26 | N | T_softbg | 11 | 2 | 0 | 0 | 0 |
 | 2026-11-26 | D | T_tipcard | 21 | 2 | 0 | 0 | 0 |
-| 2026-11-26 | N | T_softbg | 6 | 1 | 0 | 0 | 0 |
+| 2026-11-26 | N | T_softbg | 7 | 1 | 0 | 0 | 0 |
 | 2026-11-25 | N | T_softbg | 6 | 1 | 0 | 0 | 0 |
 | 2026-11-25 | N | T_overlay | 13 | 2 | 0 | 0 | 0 |
 | 2026-11-25 | A | T_listicle | 25 | 2 | 0 | 0 | 0 |
@@ -78,12 +82,12 @@ _Last updated: 2026-12-10 UTC_
 | 2026-11-22 | N | T_overlay | 13 | 1 | 0 | 0 | 0 |
 | 2026-11-21 | N | T_overlay | 8 | 1 | 0 | 0 | 0 |
 | 2026-11-21 | C | T_listicle | 7 | 2 | 0 | 0 | 0 |
-| 2026-11-21 | N | T_overlay | 8 | 2 | 0 | 0 | 0 |
+| 2026-11-21 | N | T_overlay | 9 | 2 | 0 | 0 | 0 |
 | 2026-11-21 | N | T_overlay | 7 | 1 | 0 | 0 | 0 |
-| 2026-11-20 | N | T_overlay | 9 | 1 | 0 | 0 | 0 |
+| 2026-11-20 | N | T_overlay | 10 | 1 | 0 | 0 | 0 |
 | 2026-11-20 | D | T_tipcard | 8 | 1 | 0 | 0 | 0 |
-| 2026-11-20 | N | T_overlay | 13 | 3 | 0 | 0 | 0 |
-| 2026-11-20 | R | T_overlay | 56 | 4 | 0 | 0 | 0 |
+| 2026-11-20 | N | T_overlay | 14 | 3 | 0 | 0 | 0 |
+| 2026-11-20 | R | T_overlay | 57 | 4 | 0 | 0 | 0 |
 | 2026-11-19 | N | T_softbg | 11 | 2 | 0 | 0 | 0 |
 | 2026-11-19 | A | T_overlay | 21 | 2 | 0 | 0 | 0 |
 | 2026-11-19 | N | T_softbg | 13 | 3 | 0 | 0 | 0 |
@@ -94,14 +98,14 @@ _Last updated: 2026-12-10 UTC_
 | 2026-11-18 | N | T_overlay | 16 | 3 | 0 | 0 | 0 |
 | 2026-11-17 | N | T_softbg | 5 | 2 | 0 | 0 | 0 |
 | 2026-11-17 | B | T_campaign | 27 | 4 | 0 | 0 | 0 |
-| 2026-11-17 | N | T_softbg | 19 | 3 | 0 | 0 | 0 |
+| 2026-11-17 | N | T_softbg | 20 | 3 | 0 | 0 | 0 |
 | 2026-11-16 | N | T_overlay | 10 | 1 | 0 | 0 | 0 |
 | 2026-11-16 | C | T_listicle | 7 | 4 | 0 | 0 | 0 |
 | 2026-11-16 | N | T_tipcard | 7 | 2 | 0 | 0 | 0 |
 | 2026-11-15 | N | T_softbg | 6 | 3 | 0 | 0 | 0 |
 | 2026-11-15 | N | T_overlay | 14 | 2 | 0 | 0 | 0 |
 | 2026-11-15 | N | T_softbg | 10 | 3 | 0 | 0 | 0 |
-| 2026-11-14 | N | T_overlay | 35 | 4 | 1 | 0 | 0 |
+| 2026-11-14 | N | T_overlay | 37 | 4 | 1 | 0 | 0 |
 | 2026-11-14 | A | T_overlay | 10 | 3 | 0 | 0 | 0 |
 | 2026-11-14 | N | T_overlay | 5 | 2 | 0 | 0 | 0 |
 | 2026-11-14 | N | T_overlay | 8 | 3 | 0 | 0 | 0 |
@@ -113,16 +117,12 @@ _Last updated: 2026-12-10 UTC_
 | 2026-11-12 | N | T_overlay | 12 | 3 | 0 | 0 | 0 |
 | 2026-11-12 | D | T_tipcard | 19 | 3 | 0 | 0 | 0 |
 | 2026-11-12 | N | T_listicle | 4 | 1 | 0 | 0 | 0 |
-| 2026-11-12 | N | T_overlay | 57 | 2 | 0 | 0 | 0 |
-| 2026-11-11 | N | T_overlay | 12 | 2 | 0 | 0 | 0 |
-| 2026-11-11 | C | T_overlay | 21 | 3 | 0 | 0 | 0 |
+| 2026-11-12 | N | T_overlay | 62 | 2 | 0 | 0 | 0 |
 | 2026-11-11 | N | T_overlay | 8 | 3 | 0 | 0 | 0 |
 | 2026-11-11 | N | T_softbg | 8 | 3 | 0 | 0 | 0 |
-| 2026-11-10 | N | T_overlay | 11 | 4 | 0 | 0 | 0 |
-| 2026-11-10 | N | T_overlay | 8 | 2 | 0 | 0 | 0 |
 
 ### 🏆 Top 3 by reach
 
-1. **2026-11-12** (N-T_overlay) — reach **57**, saved 0, likes 2
-2. **2026-11-20** (R-T_overlay) — reach **56**, saved 0, likes 4
-3. **2026-12-03** (N-T_overlay) — reach **48**, saved 1, likes 3
+1. **2026-11-12** (N-T_overlay) — reach **62**, saved 0, likes 2
+2. **2026-11-20** (R-T_overlay) — reach **57**, saved 0, likes 4
+3. **2026-12-03** (N-T_overlay) — reach **54**, saved 1, likes 3
