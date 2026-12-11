@@ -10653,6 +10653,26 @@
       ],
       "ig_media_id": "18151963045603115",
       "fb_post_id": "1120701334458496_122136892047301053"
+    },
+    {
+      "timestamp": "2026-12-11T16:13:05Z",
+      "date": "2026-12-12",
+      "weekday": "土",
+      "week_num": 2,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: The US Government Fails To Catch Shadowy Osmo Pocket 4P Impo",
+      "template": "T_overlay",
+      "heading_image": "DJI酷似カメラ\n米政府の摘発難航",
+      "caption_preview": "【最新映像機材ニュース】\n\n米国で「DJI製品に酷似したカメラ」を販売してきたXtra Technology社を巡る問題が、新たな局面を迎えています。今夏に米連邦政府との間で摘発問題が発生し、同社は「政府と直接協議して解決を図る」と表明していましたが、その後の動きは不透明なまま。PetaPixelが今回、その続報を報じました。\n\n■ 注目ポイント\n・Xtra Technologyは、DJI Osm",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-11.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-12-011250.jpg"
+      ],
+      "ig_media_id": "18037449305857373",
+      "fb_post_id": "1120701334458496_122136917547301053",
+      "source_url": "https://petapixel.com/2026/12/11/the-us-government-fails-to-catch-shadowy-osmo-pocket-4p-imposters/",
+      "source": "PetaPixel"
     }
   ]
 }
