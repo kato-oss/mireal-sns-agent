@@ -10691,6 +10691,26 @@
       ],
       "ig_media_id": "18136346543503796",
       "fb_post_id": "1120701334458496_122136940161301053"
+    },
+    {
+      "timestamp": "2026-12-11T22:43:45Z",
+      "date": "2026-12-12",
+      "weekday": "土",
+      "week_num": 2,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: A First Look China Lucky’s Brand-New Chromogenic Black-and-W",
+      "template": "T_overlay",
+      "heading_image": "Lucky Mono400\n登場",
+      "caption_preview": "【最新映像機材ニュース】\n\n中国のChina Lucky Filmが新作モノクロフィルム「Mono400」を発表。C-41現像に対応するクロモジェニック(色素形成型)白黒ネガフィルムで、現行市場ではIlford XP2 Superに次ぐ数少ない選択肢となる。\n\n■ 注目ポイント\n・ISO400のクロモジェニック・モノクロネガ\n・C-41プロセスで現像可能(通常のカラーネガと同じ処理ラボでOK)\n・",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-11.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-12-074327.jpg"
+      ],
+      "ig_media_id": "17998440741073365",
+      "fb_post_id": "1120701334458496_122136944241301053",
+      "source_url": "https://petapixel.com/2026/12/11/a-first-look-china-luckys-brand-new-chromogenic-black-and-white-film/",
+      "source": "PetaPixel"
     }
   ]
 }
