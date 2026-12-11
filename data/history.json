@@ -10607,6 +10607,26 @@
       "fb_post_id": "1120701334458496_122136837801301053",
       "source_url": "https://petapixel.com/2026/12/10/chroma-six17-review-the-most-well-rounded-medium-format-panoramic-camera/",
       "source": "PetaPixel"
+    },
+    {
+      "timestamp": "2026-12-11T03:00:39Z",
+      "date": "2026-12-11",
+      "weekday": "金",
+      "week_num": 2,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Meike’s new 35mm F1.2 gives Nikon Z shooters a fast prime fo",
+      "template": "T_overlay",
+      "heading_image": "Meike 35mm F1.2\nNikon Zに登場",
+      "caption_preview": "【最新映像機材ニュース】\n\n中国のレンズメーカーMeikeが、Nikon Zマウント向けに新たな35mm F1.2の大口径単焦点レンズを発表。純正NikkorやSigmaの同クラスより手頃な価格設定で、明るい単焦点を求めるZユーザーの選択肢を広げる一本。\n\n■ 注目ポイント\n・F1.2の大口径で浅い被写界深度と低照度性能を確保\n・Nikon Zマウントネイティブ設計のフルサイズ対応\n・純正・Sig",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-11.jpg",
+      "bgs_used": [
+        "bg-073.jpg"
+      ],
+      "ig_media_id": "18067501964803023",
+      "fb_post_id": "1120701334458496_122136852801301053",
+      "source_url": "https://www.dpreview.com/news/meikes-new-35mm-f1-2-gives-nikon-z-shooters-a-fast-prime-for-less/",
+      "source": "DPReview"
     }
   ]
 }
