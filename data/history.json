@@ -10769,6 +10769,26 @@
       "fb_post_id": "1120701334458496_122137009641301053",
       "source_url": "https://petapixel.com/2026/12/12/chris-and-jordans-list-of-the-best-and-worst-cameras-and-lenses-of-2026/",
       "source": "PetaPixel"
+    },
+    {
+      "timestamp": "2026-12-12T21:22:38Z",
+      "date": "2026-12-13",
+      "weekday": "日",
+      "week_num": 2,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: The New York Times to Acquire Letterboxd – Platform Stays Fr",
+      "template": "T_softbg",
+      "heading_image": "NYT、映画SNS\nLetterboxd を買収",
+      "caption_preview": "【最新映像機材ニュース】\n\nニューヨーク・タイムズ社が、映画ログ・レビューSNS「Letterboxd（レターボックスド）」を3億3000万ドル（全額キャッシュ）で買収することで合意。同社にとってThe Athletic買収以来の大型案件となる。\n\n■ 注目ポイント\n・買収総額は3.3億ドル、全額キャッシュ取引\n・Letterboxdは引き続き無料、本拠地もニュージーランド・オークランドのまま\n・",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-12.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-13-062225.jpg"
+      ],
+      "ig_media_id": "18379336552212358",
+      "fb_post_id": "1120701334458496_122137045095301053",
+      "source_url": "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/",
+      "source": "CineD"
     }
   ]
 }
