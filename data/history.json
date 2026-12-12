@@ -10731,6 +10731,24 @@
       "fb_post_id": "1120701334458496_122136955407301053",
       "source_url": "https://www.newsshooter.com/2026/12/11/laowa-aksen-45mm-f-2-8-1-5x-17-5mm-f-1-75-10x-ultra-macro-apo-series-review/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-12T12:16:08Z",
+      "date": "2026-12-12",
+      "weekday": "土",
+      "week_num": 2,
+      "pillar": "A",
+      "format": "F3",
+      "theme": "「打ち合わせ→即撮影」",
+      "template": "T_overlay",
+      "heading_image": "午前ヒアリング\n午後そのまま撮影",
+      "caption_preview": "「打ち合わせから撮影まで、何週間かかりますか?」\n\nこの質問をよくいただきます。\n\n一般的な動画制作では、ヒアリング→企画書→絵コンテ→スケジュール調整→撮影、で2〜4週間が普通。\n\nMIREALのONE DAY PROMOTIONは違います。\n\n午前中にオンラインまたは対面でヒアリング。\nその場で撮影内容・カット構成・話す内容を固める。\n午後、そのままカメラを回す。\n翌営業日、編集データが届く。",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-12.jpg",
+      "bgs_used": [
+        "bg-018.jpg"
+      ],
+      "ig_media_id": "18120337906833093",
+      "fb_post_id": "1120701334458496_122136994179301053"
     }
   ]
 }
