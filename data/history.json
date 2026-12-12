@@ -10711,6 +10711,26 @@
       "fb_post_id": "1120701334458496_122136944241301053",
       "source_url": "https://petapixel.com/2026/12/11/a-first-look-china-luckys-brand-new-chromogenic-black-and-white-film/",
       "source": "PetaPixel"
+    },
+    {
+      "timestamp": "2026-12-12T03:00:45Z",
+      "date": "2026-12-12",
+      "weekday": "土",
+      "week_num": 2,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Laowa Aksen 45mm f/2.8 1-5X & 17.5mm f/1.75-10X Ultra Macro ",
+      "template": "T_overlay",
+      "heading_image": "Laowa Aksen\n超マクロ新世代",
+      "caption_preview": "【最新映像機材ニュース】\n\nLaowaから新シリーズ「Aksen Ultra Macro APO」が登場。フルフレーム対応のパーフォーカルズーム式ウルトラマクロという意欲作で、45mm f/2.8 1-5x と 17.5mm f/1.7 5-10x の2本構成。それぞれフォト版とシネ版が用意され、シネ版はPLマウントも選択可能。\n\n■ 注目ポイント\n・ズーム全域でピント面を維持するパーフォーカル設",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-12.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-12-120028.jpg"
+      ],
+      "ig_media_id": "17947088211389126",
+      "fb_post_id": "1120701334458496_122136955407301053",
+      "source_url": "https://www.newsshooter.com/2026/12/11/laowa-aksen-45mm-f-2-8-1-5x-17-5mm-f-1-75-10x-ultra-macro-apo-series-review/",
+      "source": "Newsshooter"
     }
   ]
 }
