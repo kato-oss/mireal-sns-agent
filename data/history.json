@@ -10749,6 +10749,26 @@
       ],
       "ig_media_id": "18120337906833093",
       "fb_post_id": "1120701334458496_122136994179301053"
+    },
+    {
+      "timestamp": "2026-12-12T15:28:55Z",
+      "date": "2026-12-13",
+      "weekday": "日",
+      "week_num": 2,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Chris and Jordan’s List of the Best and Worst Cameras and Le",
+      "template": "T_softbg",
+      "heading_image": "今年のベスト\n機材が決まる",
+      "caption_preview": "【最新映像機材ニュース】\n\nPetaPixelの名物企画、Chris Niccolls & Jordan Drakeによる「2026年ベスト&ワースト カメラ/レンズ」年末総括が公開。恒例のカクテル片手の軽妙な掛け合いで、今年リリースされた機材を辛口レビューで振り返る内容。\n\n■ 注目ポイント\n・2026年に発売された主要カメラ/レンズを総ざらい\n・「ベスト」だけでなく「ワースト」も忖度なく選出\n",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-12.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-13-002835.jpg"
+      ],
+      "ig_media_id": "18027818813714518",
+      "fb_post_id": "1120701334458496_122137009641301053",
+      "source_url": "https://petapixel.com/2026/12/12/chris-and-jordans-list-of-the-best-and-worst-cameras-and-lenses-of-2026/",
+      "source": "PetaPixel"
     }
   ]
 }
