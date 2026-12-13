@@ -10829,6 +10829,26 @@
       "fb_post_id": "1120701334458496_122137107531301053",
       "source_url": "https://petapixel.com/2026/12/13/how-insta360-grew-from-a-360-camera-upstart-into-a-global-imaging-powerhouse/",
       "source": "PetaPixel"
+    },
+    {
+      "timestamp": "2026-12-13T20:42:29Z",
+      "date": "2026-12-14",
+      "weekday": "月",
+      "week_num": 2,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: How to listen to music on your Roku TV with the screen off",
+      "template": "T_overlay",
+      "heading_image": "Roku TVで画面を\n消して音楽再生",
+      "caption_preview": "【最新映像機材ニュース】\n\nRoku TV で音楽を流す際、画面を点けっぱなしにする必要がなくなる使い方が紹介されています。プレイリスト再生中にディスプレイをオフにし、スタンバイ状態からも音声のみを呼び出せる仕様です。\n\n■ 注目ポイント\n・オーディオ再生中にディスプレイをオフ化\n・スタンバイ状態からも音楽再生を継続\n・画面を消すことで消費電力を節約\n\n■ なぜ注目すべきか\nスマートTVを「スピー",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-13.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-14-054215.jpg"
+      ],
+      "ig_media_id": "17965430931263970",
+      "fb_post_id": "1120701334458496_122137156101301053",
+      "source_url": "https://www.engadget.com/2339012/roku-tv-listen-to-music-with-screen-off/",
+      "source": "Engadget"
     }
   ]
 }
