@@ -10789,6 +10789,26 @@
       "fb_post_id": "1120701334458496_122137045095301053",
       "source_url": "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/",
       "source": "CineD"
+    },
+    {
+      "timestamp": "2026-12-13T01:46:34Z",
+      "date": "2026-12-13",
+      "weekday": "日",
+      "week_num": 2,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: The biggest issues with using OLED TVs as PC monitors",
+      "template": "T_overlay",
+      "heading_image": "OLED TVを\nPCモニタに？",
+      "caption_preview": "【最新映像機材ニュース】\n\n大型OLED TVを編集用ディスプレイとして流用するクリエイターが増えていますが、Engadgetが「PCモニタとして使う際の無視できない問題点」を指摘しています。\n\n■ 注目ポイント\n・焼き付きリスク: タスクバーやPremiere/DaVinciのUIなど静止表示が多く、OLEDの弱点を直撃\n・姿勢とピクセル密度: 42〜48インチを近距離で使うと首への負担大、PP",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-13.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-13-104620.jpg"
+      ],
+      "ig_media_id": "18057501953603809",
+      "fb_post_id": "1120701334458496_122137058643301053",
+      "source_url": "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/",
+      "source": "Engadget"
     }
   ]
 }
