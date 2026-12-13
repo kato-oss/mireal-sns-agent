@@ -10809,6 +10809,26 @@
       "fb_post_id": "1120701334458496_122137058643301053",
       "source_url": "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-13T14:17:06Z",
+      "date": "2026-12-13",
+      "weekday": "日",
+      "week_num": 2,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: How Insta360 Grew From a 360-Camera Upstart Into a Global Im",
+      "template": "T_softbg",
+      "heading_image": "360度カメラから\n世界的イメージング企業へ",
+      "caption_preview": "【最新映像機材ニュース】\n\n2015年にJK Liu氏が創業したInsta360が、世界最大級の360度カメラメーカーから、イメージング業界全体の主要プレイヤーへと成長した軌跡をPetaPixelが特集。数ヶ月前にはニューヨーク・タイムズスクエアに米国初の旗艦店をオープンし、さらなる拡大の兆しを見せている。\n\n■ 注目ポイント\n・2015年創業からわずか10年で世界的ブランドへ\n・360度カメラ市",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-13.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-13-231648.jpg"
+      ],
+      "ig_media_id": "18122657971785193",
+      "fb_post_id": "1120701334458496_122137107531301053",
+      "source_url": "https://petapixel.com/2026/12/13/how-insta360-grew-from-a-360-camera-upstart-into-a-global-imaging-powerhouse/",
+      "source": "PetaPixel"
     }
   ]
 }
