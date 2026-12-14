@@ -10849,6 +10849,26 @@
       "fb_post_id": "1120701334458496_122137156101301053",
       "source_url": "https://www.engadget.com/2339012/roku-tv-listen-to-music-with-screen-off/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-14T01:32:19Z",
+      "date": "2026-12-14",
+      "weekday": "月",
+      "week_num": 2,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: The clever way you can turn any smartphone into a pocket-siz",
+      "template": "T_overlay",
+      "heading_image": "スマホが\n赤外線カメラに",
+      "caption_preview": "【最新映像機材ニュース】\n\nEngadgetが、スマートフォンをサーマルカメラ(赤外線カメラ)として活用する方法を解説。アプリ単体では熱を検知できないが、Lightning/USB-Cに接続する外付け赤外線センサーを使うことで、ポケットサイズの熱画像装置として機能する。\n\n■ 注目ポイント\n・FLIR ONEやSeek Thermalなどの外付け赤外線センサーをスマホに直挿しして使用\n・解像度は1",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-14.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-14-103203.jpg"
+      ],
+      "ig_media_id": "18137265352815756",
+      "fb_post_id": "1120701334458496_122137170789301053",
+      "source_url": "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/",
+      "source": "Engadget"
     }
   ]
 }
