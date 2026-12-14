@@ -10887,6 +10887,26 @@
       ],
       "ig_media_id": "17939348271421165",
       "fb_post_id": "1120701334458496_122137198707301053"
+    },
+    {
+      "timestamp": "2026-12-14T15:25:43Z",
+      "date": "2026-12-15",
+      "weekday": "火",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Vivo X500 Pro Max Review: As Much a Camera as a Phone",
+      "template": "T_overlay",
+      "heading_image": "スマホというより\nカメラだ",
+      "caption_preview": "【最新映像機材ニュース】\n\nPetaPixelがVivoのフラッグシップスマホ「X500 Pro Max」をレビュー。中国ブランドを知らない人に渡して撮影させると、その画質に驚くという導入から始まる、カメラ性能に振り切った一台として紹介されている。\n\n■ 注目ポイント\n・「スマホというよりカメラ」とレビュアーが評する画作り\n・Vivoフラッグシップとして最新のイメージング技術を搭載\n・中国ブランド",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-14.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-15-002526.jpg"
+      ],
+      "ig_media_id": "18131703136851302",
+      "fb_post_id": "1120701334458496_122137220271301053",
+      "source_url": "https://petapixel.com/2026/12/14/vivo-x500-pro-max-review-as-much-a-camera-as-a-phone/",
+      "source": "PetaPixel"
     }
   ]
 }
