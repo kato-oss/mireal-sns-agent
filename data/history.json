@@ -10869,6 +10869,24 @@
       "fb_post_id": "1120701334458496_122137170789301053",
       "source_url": "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-14T10:37:28Z",
+      "date": "2026-12-14",
+      "weekday": "月",
+      "week_num": 2,
+      "pillar": "D",
+      "format": "F1",
+      "theme": "「失敗する動画の3パターン」",
+      "template": "T_listicle",
+      "heading_image": "失敗する動画の\n3つの共通パターン",
+      "caption_preview": "「せっかく動画を作ったのに、再生数が伸びない」\nそんな相談を、私たちは毎月のように受けます。\n\n中小企業の現場で見てきた、失敗する動画には3つの共通パターンがあります。\n\n1つ目は「伝えたいことを詰め込みすぎ」\n30秒の動画に会社概要・商品紹介・採用情報まで入れると、結局なにも残らない。1本1メッセージが鉄則です。\n\n2つ目は「冒頭3秒で興味を失う構成」\nロゴアニメーションから入る動画は、SNSで",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-14.jpg",
+      "bgs_used": [
+        "bg-003.jpg"
+      ],
+      "ig_media_id": "17939348271421165",
+      "fb_post_id": "1120701334458496_122137198707301053"
     }
   ]
 }
