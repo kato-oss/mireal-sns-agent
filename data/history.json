@@ -10965,6 +10965,26 @@
       ],
       "ig_media_id": "18113433719260982",
       "fb_post_id": "1120701334458496_122137365219301053"
+    },
+    {
+      "timestamp": "2026-12-15T20:07:37Z",
+      "date": "2026-12-16",
+      "weekday": "水",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: What Xiaomi and Leica Have Learned From Each Other About Pho",
+      "template": "T_softbg",
+      "heading_image": "Xiaomi×Leica\n深化する協業",
+      "caption_preview": "【最新映像機材ニュース】\n\nXiaomiとLeicaが2021年に始めたパートナーシップが、単なるレンズ共同開発を超えた段階に入っている。両社幹部がPetaPixelに語ったところによると、協業領域はハードウェアからイメージスタイル、AI処理、さらには「何を作らないか」の判断にまで拡大しているという。\n\n■ 注目ポイント\n・スマホメーカーの高速な製品サイクルと、100年超のカメラ遺産を融合\n・Le",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-15.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-16-050721.jpg"
+      ],
+      "ig_media_id": "18099295376183895",
+      "fb_post_id": "1120701334458496_122137382019301053",
+      "source_url": "https://petapixel.com/2026/12/15/what-xiaomi-and-leica-have-learned-from-each-other-about-photography/",
+      "source": "PetaPixel"
     }
   ]
 }
