@@ -11043,6 +11043,26 @@
       ],
       "ig_media_id": "18122902775601618",
       "fb_post_id": "1120701334458496_122137442307301053"
+    },
+    {
+      "timestamp": "2026-12-16T12:10:52Z",
+      "date": "2026-12-16",
+      "weekday": "水",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: NANLUX BE Mount Projection Attachment 25°–50° Introduced – Z",
+      "template": "T_overlay",
+      "heading_image": "NANLUX新型\nズーム投影レンズ",
+      "caption_preview": "【最新映像機材ニュース】\n\nNANLUXが新型「BE Mount Projection Attachment 25°–50°」を発表。Evoke 600C向けに設計されたズーム式プロジェクションオプティクスで、800W以下のBowensマウント機材にも対応する（NANLITE FC-300B/FC-500B/FC-500Cは非対応）。価格は$985、現在出荷中。\n\n■ 注目ポイント\n・25°〜50",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-16.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-16-211036.jpg"
+      ],
+      "ig_media_id": "17986703691136734",
+      "fb_post_id": "1120701334458496_122137449309301053",
+      "source_url": "https://www.cined.com/nanlux-be-mount-projection-attachment-25-50-introduced-zoom-b-size-gobos/",
+      "source": "CineD"
     }
   ]
 }
