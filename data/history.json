@@ -11083,6 +11083,26 @@
       "fb_post_id": "1120701334458496_122137469745301053",
       "source_url": "https://www.dpreview.com/news/canon-g7-x-iii-and-fujifilm-x100vi-crash-lensrentals-2026-top-20/",
       "source": "DPReview"
+    },
+    {
+      "timestamp": "2026-12-16T19:46:20Z",
+      "date": "2026-12-17",
+      "weekday": "木",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Spotify offers 15 more hours of Audiobooks+ per month with n",
+      "template": "T_overlay",
+      "heading_image": "Spotify\n月30時間に拡張",
+      "caption_preview": "【最新映像機材ニュース】\n\nSpotifyがオーディオブック向けの新アドオン「Audiobooks+」を発表。既存のPremiumプランに付属する月15時間の聴取枠に加え、追加で月15時間を提供。合計で月30時間までオーディオブックを楽しめるようになりました。\n\n■ 注目ポイント\n・新アドオン購入で月+15時間のオーディオブック聴取が可能\n・既存の15時間と合わせて合計30時間/月に拡張\n・Unl",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-16.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-17-044603.jpg"
+      ],
+      "ig_media_id": "17905485246387798",
+      "fb_post_id": "1120701334458496_122137486317301053",
+      "source_url": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
+      "source": "Engadget"
     }
   ]
 }
