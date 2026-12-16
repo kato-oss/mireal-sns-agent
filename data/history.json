@@ -11005,6 +11005,26 @@
       "fb_post_id": "1120701334458496_122137415007301053",
       "source_url": "https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-16T04:39:16Z",
+      "date": "2026-12-16",
+      "weekday": "水",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Blackmagic Camera 3.6 for iOS",
+      "template": "T_overlay",
+      "heading_image": "BMカメラ3.6\niOSで配信対応",
+      "caption_preview": "【最新映像機材ニュース】\n\nBlackmagic DesignがiOS向け撮影アプリ「Blackmagic Camera 3.6」をリリース。Ambisonicマイク対応と、FacebookやInstagramなど主要SNSへのダイレクトライブ配信機能が追加された。\n\n■ 注目ポイント\n・Blackmagic Ambisonic Microphone に正式対応し、iPhoneで360度音声収録が",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-16.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-16-133901.jpg"
+      ],
+      "ig_media_id": "18121412744042279",
+      "fb_post_id": "1120701334458496_122137424403301053",
+      "source_url": "https://www.newsshooter.com/2026/12/15/blackmagic-camera-3-6-for-ios/",
+      "source": "Newsshooter"
     }
   ]
 }
