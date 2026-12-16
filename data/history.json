@@ -10985,6 +10985,26 @@
       "fb_post_id": "1120701334458496_122137382019301053",
       "source_url": "https://petapixel.com/2026/12/15/what-xiaomi-and-leica-have-learned-from-each-other-about-photography/",
       "source": "PetaPixel"
+    },
+    {
+      "timestamp": "2026-12-16T01:48:14Z",
+      "date": "2026-12-16",
+      "weekday": "水",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Why your SSD speeds may drop during big file transfers (and ",
+      "template": "T_softbg",
+      "heading_image": "高速SSDが\n突然遅くなる理由",
+      "caption_preview": "【最新映像機材ニュース】\n\n高速なはずのSSDが、大容量ファイル転送の途中で突然速度低下する現象について、Engadgetが仕組みと対策を解説。4K/6K RAW素材を扱う映像クリエイターなら一度は経験する「あの減速」の正体に迫る内容。\n\n■ 注目ポイント\n・多くのTLC/QLC SSDはSLCキャッシュを使い、高速書き込みを演出している\n・キャッシュ容量を超えた時点で本来のTLC/QLC速度まで",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-16.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-16-104757.jpg"
+      ],
+      "ig_media_id": "17924794899242438",
+      "fb_post_id": "1120701334458496_122137415007301053",
+      "source_url": "https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/",
+      "source": "Engadget"
     }
   ]
 }
