@@ -11063,6 +11063,26 @@
       "fb_post_id": "1120701334458496_122137449309301053",
       "source_url": "https://www.cined.com/nanlux-be-mount-projection-attachment-25-50-introduced-zoom-b-size-gobos/",
       "source": "CineD"
+    },
+    {
+      "timestamp": "2026-12-16T16:32:37Z",
+      "date": "2026-12-17",
+      "weekday": "木",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Canon G7 X III and Fujifilm X100VI crash Lensrentals’ 2026 t",
+      "template": "T_overlay",
+      "heading_image": "Lensrentals\n2026年TOP20",
+      "caption_preview": "【最新映像機材ニュース】\n\n機材レンタル大手Lensrentalsが2026年の人気機材TOP20を発表。入手困難な高級コンパクト機 Canon PowerShot G7 X Mark III と Fujifilm X100VI がそろってランクインし、注目を集めています。\n\n■ 注目ポイント\n・カメラ部門は入手困難な高級コンパクトとエンスージアスト向けILC(レンズ交換式)が多数ランクイン\n・レ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-16.jpg",
+      "bgs_used": [
+        "bg-092.jpg"
+      ],
+      "ig_media_id": "18482015755136083",
+      "fb_post_id": "1120701334458496_122137469745301053",
+      "source_url": "https://www.dpreview.com/news/canon-g7-x-iii-and-fujifilm-x100vi-crash-lensrentals-2026-top-20/",
+      "source": "DPReview"
     }
   ]
 }
