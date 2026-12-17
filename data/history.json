@@ -11103,6 +11103,32 @@
       "fb_post_id": "1120701334458496_122137486317301053",
       "source_url": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-17T03:09:14Z",
+      "date": "2026-12-17",
+      "weekday": "木",
+      "week_num": 3,
+      "pillar": "A",
+      "format": "F3",
+      "theme": "「明日撮影に来てください」",
+      "template": "T_campaign",
+      "heading_image": "その連絡から24時間以内に納品",
+      "caption_preview": "「明日、撮影に来てもらえませんか」\n\n この一本の電話から、動画が納品されるまで。\nMIREALのONE DAY PROMOTIONなら、最短で翌営業日に手元に届きます。\n\n―――\n\n【ビフォー】\n来週、展示会。\nパンフレットだけでは物足りない。\n動画が欲しい。でも、普通に頼めば2〜4週間。\n見積もりは60万円超。\n\n「もう、間に合わない」\n\n【アフター】\n夕方、MIREALに連絡。\n翌朝、スタッ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-17.jpg",
+      "bgs_used": [
+        "bg-008.jpg",
+        "bg-079.jpg",
+        "bg-059.jpg",
+        "bg-070.jpg",
+        "bg-016.jpg",
+        "bg-004.jpg",
+        "bg-012.jpg",
+        "bg-083.jpg",
+        "bg-064.jpg"
+      ],
+      "ig_media_id": "18114792530576359",
+      "fb_post_id": "1120701334458496_122137509009301053"
     }
   ]
 }
