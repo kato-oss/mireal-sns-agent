@@ -11149,6 +11149,26 @@
       "fb_post_id": "1120701334458496_122137524105301053",
       "source_url": "https://www.newsshooter.com/2026/12/16/shitsukan-tools-color-grading-plugins-for-davinci-resolve-studio-final-cut-pro/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-17T12:10:23Z",
+      "date": "2026-12-17",
+      "weekday": "木",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Hasselblad XCD 65mm f/1.7 E Review: Super Fast, Super Good, ",
+      "template": "T_softbg",
+      "heading_image": "中判に宿る\n大口径の詩情",
+      "caption_preview": "【最新映像機材ニュース】\n\nHasselblad が中判ミラーレス X システム用の新レンズ「XCD 65mm f/1.7 E」をリリース。PetaPixel のレビューでは、光学性能・造りともに最上級と評価される一方、価格 $5,200 というハッセルらしい強気の設定に。\n\n■ 注目ポイント\n・中判フォーマットで f/1.7 の大口径\n・35mm 判換算で約 51mm 相当、標準域の表現力\n・開",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-17.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-17-211004.jpg"
+      ],
+      "ig_media_id": "18197364391405973",
+      "fb_post_id": "1120701334458496_122137542549301053",
+      "source_url": "https://petapixel.com/2026/12/17/hasselblad-xcd-65mm-f-1-7-e-review-super-fast-super-good-super-expensive/",
+      "source": "PetaPixel"
     }
   ]
 }
