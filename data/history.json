@@ -11129,6 +11129,26 @@
       ],
       "ig_media_id": "18114792530576359",
       "fb_post_id": "1120701334458496_122137509009301053"
+    },
+    {
+      "timestamp": "2026-12-17T06:59:54Z",
+      "date": "2026-12-17",
+      "weekday": "木",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Shitsukan Tools– color grading plugins for DaVinci Resolve S",
+      "template": "T_softbg",
+      "heading_image": "フィルムのように\n思考するカラー",
+      "caption_preview": "【最新映像機材ニュース】\n\nドイツのシネマトグラファー/カラリスト Stephan Wagner 氏が、DaVinci Resolve Studio (Mac/Windows) および Final Cut Pro 向けのカラーグレーディングプラグイン「Shitsukan Tools」をリリース。LUTに頼らず「フィルムのように考える」設計が特徴です。\n\n■ 注目ポイント\n・ネガ/プリントをフレーム",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-17.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-17-155938.jpg"
+      ],
+      "ig_media_id": "17917508061664689",
+      "fb_post_id": "1120701334458496_122137524105301053",
+      "source_url": "https://www.newsshooter.com/2026/12/16/shitsukan-tools-color-grading-plugins-for-davinci-resolve-studio-final-cut-pro/",
+      "source": "Newsshooter"
     }
   ]
 }
