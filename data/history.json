@@ -11169,6 +11169,26 @@
       "fb_post_id": "1120701334458496_122137542549301053",
       "source_url": "https://petapixel.com/2026/12/17/hasselblad-xcd-65mm-f-1-7-e-review-super-fast-super-good-super-expensive/",
       "source": "PetaPixel"
+    },
+    {
+      "timestamp": "2026-12-17T16:14:29Z",
+      "date": "2026-12-18",
+      "weekday": "金",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Halide 3.5 Brings New Black-and-White Look and Major Speed B",
+      "template": "T_overlay",
+      "heading_image": "Halide 3.5 公開\n新モノクロルック追加",
+      "caption_preview": "【最新映像機材ニュース】\n\niOS向け定番カメラアプリ「Halide」のバージョン3.5が公開。Photo Labの改善、フィルム由来の新たなモノクロルック、そして大幅なパフォーマンス向上が盛り込まれた。\n\n■ 注目ポイント\n・フィルム調の新しいブラック&ホワイト「Look」を追加。階調表現にこだわった仕上がり\n・Photo Lab (RAW現像ワークフロー) のUI/処理が改善され、編集体験が向",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-17.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-18-011413.jpg"
+      ],
+      "ig_media_id": "18124357858757031",
+      "fb_post_id": "1120701334458496_122137567953301053",
+      "source_url": "https://petapixel.com/2026/12/17/halide-3-5-brings-new-black-and-white-look-and-major-speed-boosts/",
+      "source": "PetaPixel"
     }
   ]
 }
