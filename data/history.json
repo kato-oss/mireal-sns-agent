@@ -11263,6 +11263,26 @@
       "fb_post_id": "1120701334458496_122137645689301053",
       "source_url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-18T16:02:24Z",
+      "date": "2026-12-19",
+      "weekday": "土",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Digital Heaven Launches CaptionMaster Mac App for Open and C",
+      "template": "T_softbg",
+      "heading_image": "字幕制作、\nひとつのMacで完結へ",
+      "caption_preview": "【最新映像機材ニュース】\n\nDigital Heavenが、Mac向け字幕制作アプリ「CaptionMaster」を2026年12月14日にリリース。アニメーション付きオープンキャプションと、放送規格に準拠したクローズドキャプションの両方を1本で扱える、業界でも珍しいスタンドアロンアプリとして打ち出されている。\n\n■ 注目ポイント\n・オープン(焼き込み)/クローズド(CC)両対応の統合ワークフロー",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-18.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-19-010207.jpg"
+      ],
+      "ig_media_id": "18121726319093890",
+      "fb_post_id": "1120701334458496_122137666737301053",
+      "source_url": "https://www.provideocoalition.com/digital-heaven-captionmaster-mac-captioning-app/",
+      "source": "ProVideoCoalition"
     }
   ]
 }
