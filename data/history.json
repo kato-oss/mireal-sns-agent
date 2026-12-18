@@ -11243,6 +11243,26 @@
       ],
       "ig_media_id": "18139145941671995",
       "fb_post_id": "1120701334458496_122137639599301053"
+    },
+    {
+      "timestamp": "2026-12-18T11:51:03Z",
+      "date": "2026-12-18",
+      "weekday": "金",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Anthropic puts up $100 million for scientists to test possib",
+      "template": "T_overlay",
+      "heading_image": "Anthropicが\n1億ドルを拠出",
+      "caption_preview": "【最新AIニュース】\n\nAnthropicが、Claudeエージェントを用いて発見された生物学上の仮説を科学者が検証するためのプログラムに、最大1億ドルを拠出すると発表。分子生物学者とClaudeが公開ゲノミクスデータを解析し、数万件に及ぶ潜在的な発見を抽出したという。\n\n■ 注目ポイント\n・Claudeエージェントが公開ゲノミクスデータを横断解析\n・分子生物学者との協働で数万件の仮説候補を抽出\n",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-18.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-18-205045.jpg"
+      ],
+      "ig_media_id": "18121602968119655",
+      "fb_post_id": "1120701334458496_122137645689301053",
+      "source_url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
+      "source": "Engadget"
     }
   ]
 }
