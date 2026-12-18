@@ -11205,6 +11205,26 @@
       "bgs_used": [],
       "ig_media_id": "18057199259813567",
       "fb_post_id": "1120701334458496_122137606923301053"
+    },
+    {
+      "timestamp": "2026-12-18T06:23:16Z",
+      "date": "2026-12-18",
+      "weekday": "金",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Seagate 12TB Expansion Desktop USB 3.0 External Hard Drive o",
+      "template": "T_overlay",
+      "heading_image": "12TB外付けHDDが\n$80オフ特価",
+      "caption_preview": "【最新映像機材ニュース】\n\nSeagateの12TB Expansion Desktop USB 3.0 外付けHDDが、通常価格から$80引きの$319.99で販売中。映像素材のアーカイブやバックアップ用途に向く大容量ストレージがセール対象になった。\n\n■ 注目ポイント\n・容量12TBでGB単価が非常に安い、アーカイブ向きの大容量クラス\n・exFATでプリフォーマット済み、WindowsとMac",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-18.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-18-152302.jpg"
+      ],
+      "ig_media_id": "18096632537214778",
+      "fb_post_id": "1120701334458496_122137623357301053",
+      "source_url": "https://www.newsshooter.com/2026/12/17/seagate-12tb-expansion-desktop-usb-3-0-external-hard-drive-on-sale-for-319-99-usd/",
+      "source": "Newsshooter"
     }
   ]
 }
