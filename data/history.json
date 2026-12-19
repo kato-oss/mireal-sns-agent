@@ -11321,6 +11321,26 @@
       "fb_post_id": "1120701334458496_122137721799301053",
       "source_url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-19T11:18:15Z",
+      "date": "2026-12-19",
+      "weekday": "土",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Save $1,000 USD on the Apple 16″ MacBook Pro (M5 Max, Space ",
+      "template": "T_overlay",
+      "heading_image": "M5 Max MBPが\n$1,000 OFF",
+      "caption_preview": "【最新映像機材ニュース】\n\nApple 16インチ MacBook Pro (M5 Max, Space Black) が$1,000 OFFの$6,999で販売中。8K RAWや重いカラグレ処理を日常的に扱う映像編集者向けのハイエンド構成がディスカウント対象に。\n\n■ 注目ポイント\n・M5 Max チップ + 40コアGPU + 16コアNeural Engine\n・128GB Unified ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-19.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-19-201757.jpg"
+      ],
+      "ig_media_id": "18383113039214526",
+      "fb_post_id": "1120701334458496_122137748079301053",
+      "source_url": "https://www.newsshooter.com/2026/12/18/save-1000-usd-on-the-apple-16-macbook-pro-m5-max-space-black/",
+      "source": "Newsshooter"
     }
   ]
 }
