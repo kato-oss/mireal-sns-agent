@@ -11341,6 +11341,26 @@
       "fb_post_id": "1120701334458496_122137748079301053",
       "source_url": "https://www.newsshooter.com/2026/12/18/save-1000-usd-on-the-apple-16-macbook-pro-m5-max-space-black/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-19T15:20:41Z",
+      "date": "2026-12-20",
+      "weekday": "日",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: We Retested the Fujifilm X-T6 Autofocus Performance with Boo",
+      "template": "T_softbg",
+      "heading_image": "X-T6のAFは\nどこまで進化したか",
+      "caption_preview": "【最新映像機材ニュース】\n\nPetaPixelがFujifilm X-T6のオートフォーカス性能を、ブーストモードのON/OFFで再テスト。初回レビュー時点で「過去のFujifilm機より明らかに改善された」と評価されたAFを、より細かく条件を分けて検証した内容です。\n\n■ 注目ポイント\n・X-T6のAFは従来機から体感レベルで進化\n・ブーストモードの有無で挙動がどう変わるかを比較\n・被写体追従・",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-19.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-20-002025.jpg"
+      ],
+      "ig_media_id": "18142714294731885",
+      "fb_post_id": "1120701334458496_122137786089301053",
+      "source_url": "https://petapixel.com/2026/12/19/we-retested-the-fujifilm-x-t6-autofocus-performance-with-boost-mode-on-and-off/",
+      "source": "PetaPixel"
     }
   ]
 }
