@@ -11361,6 +11361,26 @@
       "fb_post_id": "1120701334458496_122137786089301053",
       "source_url": "https://petapixel.com/2026/12/19/we-retested-the-fujifilm-x-t6-autofocus-performance-with-boost-mode-on-and-off/",
       "source": "PetaPixel"
+    },
+    {
+      "timestamp": "2026-12-20T05:59:11Z",
+      "date": "2026-12-20",
+      "weekday": "日",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: EMUL8 V4 film emulation plugin for DaVinci Resolve & Final C",
+      "template": "T_overlay",
+      "heading_image": "EMUL8 V4\nネイティブOFX化",
+      "caption_preview": "【最新映像機材ニュース】\n\nCINEM8が、DaVinci Resolve / Final Cut Pro向けフィルムエミュレーションプラグイン「EMUL8 V4」をリリース。従来のDCTL/PowerGridベースから、ネイティブOFXプラグインへと一から再構築された最新版です。\n\n■ 注目ポイント\n・ネイティブOFX化により、従来比で大幅なレンダリング速度向上\n・DaVinci Resolve",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-20.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-20-145854.jpg"
+      ],
+      "ig_media_id": "18138522982682404",
+      "fb_post_id": "1120701334458496_122137844439301053",
+      "source_url": "https://www.newsshooter.com/2026/12/19/emul8-v4-film-emulation-plugin-for-davinci-resolve-final-cut-pro/",
+      "source": "Newsshooter"
     }
   ]
 }
