@@ -11381,6 +11381,26 @@
       "fb_post_id": "1120701334458496_122137844439301053",
       "source_url": "https://www.newsshooter.com/2026/12/19/emul8-v4-film-emulation-plugin-for-davinci-resolve-final-cut-pro/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-20T11:27:29Z",
+      "date": "2026-12-20",
+      "weekday": "日",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: GripFilm 16mm (5/8″) Super Mini Gobo Clamp",
+      "template": "T_overlay",
+      "heading_image": "超小型ゴボクランプ\n現場の自由度を拡張",
+      "caption_preview": "【最新映像機材ニュース】\n\nGripFilmから、16mm(5/8インチ)径ロッドに対応した超小型ゴボクランプ「Super Mini Gobo Clamp」が登場。コンパクトながらヘビーデューティー設計で、現場の細かいライティング固定に活躍します。\n\n■ 注目ポイント\n・16mm(5/8\")ロッド対応の超小型ボディ\n・2つの開口部で1本または2本のロッドを同時保持可能\n・シングルノブでまとめてロッ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-20.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-20-202711.jpg"
+      ],
+      "ig_media_id": "17907593247372472",
+      "fb_post_id": "1120701334458496_122137866915301053",
+      "source_url": "https://www.newsshooter.com/2026/12/19/gripfilm-16mm-5-8-super-mini-gobo-clamp/",
+      "source": "Newsshooter"
     }
   ]
 }
