@@ -11401,6 +11401,26 @@
       "fb_post_id": "1120701334458496_122137866915301053",
       "source_url": "https://www.newsshooter.com/2026/12/19/gripfilm-16mm-5-8-super-mini-gobo-clamp/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-20T15:31:50Z",
+      "date": "2026-12-21",
+      "weekday": "月",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Hasselblad In 2026: Quality Without Quantity",
+      "template": "T_softbg",
+      "heading_image": "新作は一本。\nされど一本。",
+      "caption_preview": "【最新映像機材ニュース】\n\nPetaPixelがHasselbladの2026年を振り返る総括記事を公開。今年同社がリリースした新製品は中判Xシステム向けレンズ1本のみという、極めて寡作な一年でした。しかしその1本は際立った完成度を持つとのこと。\n\n■ 注目ポイント\n・2026年の新製品は新レンズ1本のみ\n・中判XシステムのXCDラインナップを補強\n・「量より質」を貫く開発姿勢\n\n■ なぜ注目すべ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-20.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-21-003134.jpg"
+      ],
+      "ig_media_id": "18145604647620410",
+      "fb_post_id": "1120701334458496_122137910325301053",
+      "source_url": "https://petapixel.com/2026/12/20/hasselblad-in-2026-quality-without-quantity/",
+      "source": "PetaPixel"
     }
   ]
 }
