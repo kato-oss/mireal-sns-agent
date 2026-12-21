@@ -11459,6 +11459,26 @@
       "fb_post_id": "1120701334458496_122137974855301053",
       "source_url": "https://www.newsshooter.com/2026/12/20/dji-osmo-pocket-4p-1-7x-teleconverter/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-21T13:55:51Z",
+      "date": "2026-12-21",
+      "weekday": "月",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Fujifilm Teams Up With BTS on a Special-Edition instax Squar",
+      "template": "T_overlay",
+      "heading_image": "instax × BTS\n特別仕様モデル登場",
+      "caption_preview": "【最新映像機材ニュース】\n\n富士フイルムが、韓国のポップスター BTS とのコラボレーションによる instax Square 2 インスタントカメラの特別仕様モデルを発表しました。人気のスクエアフォーマット機にアーティスト仕様のデザインを施した限定モデルです。\n\n■ 注目ポイント\n・ベースは2024年登場の instax Square 2 (1:1 スクエアフィルム対応)\n・BTS 仕様の専用デ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-21.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-21-225535.jpg"
+      ],
+      "ig_media_id": "18163071850517890",
+      "fb_post_id": "1120701334458496_122138011353301053",
+      "source_url": "https://petapixel.com/2026/12/21/fujifilm-teams-up-with-bts-on-a-special-edition-instax-square-2-camera/",
+      "source": "PetaPixel"
     }
   ]
 }
