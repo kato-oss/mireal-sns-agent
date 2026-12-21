@@ -11421,6 +11421,24 @@
       "fb_post_id": "1120701334458496_122137910325301053",
       "source_url": "https://petapixel.com/2026/12/20/hasselblad-in-2026-quality-without-quantity/",
       "source": "PetaPixel"
+    },
+    {
+      "timestamp": "2026-12-21T01:57:43Z",
+      "date": "2026-12-21",
+      "weekday": "月",
+      "week_num": 3,
+      "pillar": "C",
+      "format": "F1",
+      "theme": "「動画を作る前に決めるべき5つ」",
+      "template": "T_listicle",
+      "heading_image": "動画制作で失敗しない\n撮影前の決めごと",
+      "caption_preview": "「動画を作ったけど、思ってたのと違う」\nこれ、現場で本当によく聞きます。\n\n原因のほとんどは、撮影のウデではありません。\n作り始める前の「決めごと」が足りないだけ。\n\n私たちが初回ヒアリングで必ず確認している5つを共有します。\n\n1. 誰に見せる動画か\n「みんな」はNG。30代女性・既存顧客・採用候補、まで絞る。\n\n2. 見た人にどう動いてほしいか\n来店・問い合わせ・応募・資料請求。ゴールが1つ決",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-21.jpg",
+      "bgs_used": [
+        "bg-060.jpg"
+      ],
+      "ig_media_id": "17959710339339734",
+      "fb_post_id": "1120701334458496_122137955373301053"
     }
   ]
 }
