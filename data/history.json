@@ -11439,6 +11439,26 @@
       ],
       "ig_media_id": "17959710339339734",
       "fb_post_id": "1120701334458496_122137955373301053"
+    },
+    {
+      "timestamp": "2026-12-21T07:00:58Z",
+      "date": "2026-12-21",
+      "weekday": "月",
+      "week_num": 3,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: DJI Osmo Pocket 4P 1.7× Teleconverter",
+      "template": "T_overlay",
+      "heading_image": "DJI 1.7×\nテレコン登場",
+      "caption_preview": "【最新映像機材ニュース】\n\nDJIがOsmo Pocket 4P向けの1.7倍テレコンバーターをリリース。4Pに搭載された60mm f/1.8望遠モジュールにツイストオン式スナップで装着でき、換算約102mm相当の画角を得られます。\n\n■ 注目ポイント\n・60mm f/1.8 望遠レンズに直接クリップオン装着\n・ツイストオン式のスナップ機構で着脱が容易\n・20mm f/1.8（1インチセンサー）広",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-21.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-21-160043.jpg"
+      ],
+      "ig_media_id": "18130940741294001",
+      "fb_post_id": "1120701334458496_122137974855301053",
+      "source_url": "https://www.newsshooter.com/2026/12/20/dji-osmo-pocket-4p-1-7x-teleconverter/",
+      "source": "Newsshooter"
     }
   ]
 }
