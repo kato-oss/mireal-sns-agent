@@ -11557,6 +11557,26 @@
       "fb_post_id": "1120701334458496_122138445729301053",
       "source_url": "https://www.engadget.com/2353180/ozlo-sleepbuds-2-review/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-22T17:23:06Z",
+      "date": "2026-12-23",
+      "weekday": "水",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: James Bond Actors Ranked by Their On-Screen Chemistry With T",
+      "template": "T_softbg",
+      "heading_image": "ボンド俳優7人\nケミストリーで読む",
+      "caption_preview": "【最新映像ニュース】\n\nNoFilmSchoolが、Robert Pattinson×Denis Villeneuveによる次期007始動を前に、歴代ボンド俳優を「ボンドガールとのケミストリー」で評価する記事を公開。演技分析として読み応えのある内容です。\n\n■ 注目ポイント\n・George Lazenbyは『女王陛下の007』でDiana Riggと深い情感を見せた一作限りの俳優\n・Sean Co",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-22.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-23-022247.jpg"
+      ],
+      "ig_media_id": "17970764925212423",
+      "fb_post_id": "1120701334458496_122138479905301053",
+      "source_url": "https://nofilmschool.com/bonds-ranked-by-bond-girl-chemistry",
+      "source": "NoFilmSchool"
     }
   ]
 }
