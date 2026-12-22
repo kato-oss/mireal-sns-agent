@@ -11537,6 +11537,26 @@
       "fb_post_id": "1120701334458496_122138186703301053",
       "source_url": "https://www.newsshooter.com/2026/12/21/gopro-max-360-action-camera-on-sale-for-179-99-usd/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-22T13:16:40Z",
+      "date": "2026-12-22",
+      "weekday": "火",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Ozlo Sleepbuds 2 review: Possibly the most comfortable way t",
+      "template": "T_overlay",
+      "heading_image": "就寝用イヤホン\n新定番候補が登場",
+      "caption_preview": "【最新ガジェットニュース】\n\nBose出身チームが開発した睡眠専用イヤホン「Ozlo Sleepbuds 2」のレビューがEngadgetに掲載。夜間の装着快適性に特化した、ワイヤレス睡眠ガジェットの第2世代モデル。\n\n■ 注目ポイント\n・横向きで寝ても痛くない超小型・低背デザイン\n・睡眠導入用サウンド/ホワイトノイズをローカル再生\n・アラーム、心拍・体動センサー搭載で睡眠トラッキング対応\n\n■ ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-22.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-22-221625.jpg"
+      ],
+      "ig_media_id": "18143198396485801",
+      "fb_post_id": "1120701334458496_122138445729301053",
+      "source_url": "https://www.engadget.com/2353180/ozlo-sleepbuds-2-review/",
+      "source": "Engadget"
     }
   ]
 }
