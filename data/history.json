@@ -11517,6 +11517,26 @@
       ],
       "ig_media_id": "18152982823571347",
       "fb_post_id": "1120701334458496_122138073123301053"
+    },
+    {
+      "timestamp": "2026-12-22T07:25:59Z",
+      "date": "2026-12-22",
+      "weekday": "火",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: GoPro MAX 360 Action Camera on sale for $179.99 USD",
+      "template": "T_overlay",
+      "heading_image": "GoPro MAX 360\n$190オフでセール",
+      "caption_preview": "【最新映像機材ニュース】\n\nGoPro MAX 360 アクションカメラが米国で$179.99（約27,000円前後）にセール中。通常価格から$190オフという大幅値下げ。両面レンズによる360°全天球撮影が可能なモデル。\n\n■ 注目ポイント\n・対向配置のデュアルレンズで360°全天球キャプチャ\n・最大4992×2496の動画記録、静止画は5760×2880\n・$190オフで$179.99 USD",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-22.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-22-162544.jpg"
+      ],
+      "ig_media_id": "17988558449900353",
+      "fb_post_id": "1120701334458496_122138186703301053",
+      "source_url": "https://www.newsshooter.com/2026/12/21/gopro-max-360-action-camera-on-sale-for-179-99-usd/",
+      "source": "Newsshooter"
     }
   ]
 }
