@@ -11615,6 +11615,26 @@
       "fb_post_id": "1120701334458496_122138565735301053",
       "source_url": "https://www.newsshooter.com/2026/12/22/save-180-usd-on-the-think-tank-photo-urban-access-13-backpack/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-23T12:56:50Z",
+      "date": "2026-12-23",
+      "weekday": "水",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Security Camera Captures Ground Splitting Open During Earthq",
+      "template": "T_overlay",
+      "heading_image": "地割れの瞬間を\n防犯カメラが記録",
+      "caption_preview": "【最新映像機材ニュース】\n\n日本に設置された防犯カメラが、地震発生時に地面が裂ける瞬間を鮮明に捉えた。地表断層の破壊プロセスが映像として記録されたのは史上2例目とされ、地震学者にとっても極めて貴重な資料となっている。\n\n■ 注目ポイント\n・固定設置の防犯カメラが偶発的に地表破壊を記録\n・連続した時間軸で断層のズレの進行が可視化\n・過去に映像記録された事例はわずか1件のみ\n\n■ なぜ注目すべきか\n常",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-23.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-23-215635.jpg"
+      ],
+      "ig_media_id": "17972667633247929",
+      "fb_post_id": "1120701334458496_122138595129301053",
+      "source_url": "https://petapixel.com/2026/12/23/security-camera-captures-ground-splitting-open-during-earthquake-in-japan/",
+      "source": "PetaPixel"
     }
   ]
 }
