@@ -11577,6 +11577,24 @@
       "fb_post_id": "1120701334458496_122138479905301053",
       "source_url": "https://nofilmschool.com/bonds-ranked-by-bond-girl-chemistry",
       "source": "NoFilmSchool"
+    },
+    {
+      "timestamp": "2026-12-23T03:14:45Z",
+      "date": "2026-12-23",
+      "weekday": "水",
+      "week_num": 4,
+      "pillar": "A",
+      "format": "F1",
+      "theme": "「動画依頼の流れ全部見せ」",
+      "template": "T_listicle",
+      "heading_image": "問い合わせから\n納品まで1日",
+      "caption_preview": "「動画って、依頼してから納品まで何をどう進めるの？」\nこの質問、本当によくいただきます。\n\n一般的な動画制作は、見積もり→企画会議→絵コンテ→撮影日調整→撮影→初稿→修正→納品で、2〜4週間かかります。\n\nMIREALの ONE DAY PROMOTION なら、依頼から納品まで1営業日。\n流れを全部お見せします。\n\n【1日で完結する7ステップ】\n\n1. 問い合わせ(前日まで)\nフォームから用途と",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-23.jpg",
+      "bgs_used": [
+        "bg-020.jpg"
+      ],
+      "ig_media_id": "18123511171970005",
+      "fb_post_id": "1120701334458496_122138550081301053"
     }
   ]
 }
