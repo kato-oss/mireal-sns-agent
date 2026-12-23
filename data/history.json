@@ -11635,6 +11635,26 @@
       "fb_post_id": "1120701334458496_122138595129301053",
       "source_url": "https://petapixel.com/2026/12/23/security-camera-captures-ground-splitting-open-during-earthquake-in-japan/",
       "source": "PetaPixel"
+    },
+    {
+      "timestamp": "2026-12-23T17:00:24Z",
+      "date": "2026-12-24",
+      "weekday": "木",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: The 2026 photography gear DPReview readers want most",
+      "template": "T_overlay",
+      "heading_image": "読者が選ぶ\n2026欲しい機材",
+      "caption_preview": "【最新映像機材ニュース】\n\nDPReviewが読者コミュニティに「2026年、魔法のように玄関に届いてほしい機材は？」とアンケートを実施。写真/映像クリエイターが今最も欲している機材のトレンドが浮かび上がる結果となりました。\n\n■ 注目ポイント\n・ミラーレス世代の高画素機・高速機への関心が継続\n・単焦点レンズ(特に大口径・軽量単焦点)の需要が根強い\n・ドローンやジンバル等の映像系ツールも上位にラン",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-23.jpg",
+      "bgs_used": [
+        "bg-004.jpg"
+      ],
+      "ig_media_id": "18112738864950562",
+      "fb_post_id": "1120701334458496_122138617443301053",
+      "source_url": "https://www.dpreview.com/articles/the-2026-photography-gear-dpreview-readers-want-most/",
+      "source": "DPReview"
     }
   ]
 }
