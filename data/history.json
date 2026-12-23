@@ -11595,6 +11595,26 @@
       ],
       "ig_media_id": "18123511171970005",
       "fb_post_id": "1120701334458496_122138550081301053"
+    },
+    {
+      "timestamp": "2026-12-23T06:59:18Z",
+      "date": "2026-12-23",
+      "weekday": "水",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Save $180 USD on the Think Tank Photo Urban Access 13 Backpa",
+      "template": "T_overlay",
+      "heading_image": "Urban Access 13\n$180オフ実施中",
+      "caption_preview": "【最新映像機材ニュース】\n\nThink Tank Photo の人気カメラバックパック「Urban Access 13」が$180オフの$85.75で販売中。都市部での機動性とプロ機材の収納力を両立したモデルで、タイムセール級の値引き幅となっています。\n\n■ 注目ポイント\n・DSLR/ミラーレス本体 + 24-70mm f/2.8装着状態で収納可能\n・追加レンズ4-5本 + シューマウントフラッシ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-23.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-23-155902.jpg"
+      ],
+      "ig_media_id": "18150131023608971",
+      "fb_post_id": "1120701334458496_122138565735301053",
+      "source_url": "https://www.newsshooter.com/2026/12/22/save-180-usd-on-the-think-tank-photo-urban-access-13-backpack/",
+      "source": "Newsshooter"
     }
   ]
 }
