@@ -11693,6 +11693,26 @@
       "fb_post_id": "1120701334458496_122138671257301053",
       "source_url": "https://nofilmschool.com/lumix-production-workflow",
       "source": "NoFilmSchool"
+    },
+    {
+      "timestamp": "2026-12-24T13:01:37Z",
+      "date": "2026-12-24",
+      "weekday": "木",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Asus Unveils Five New Bright and Fast ROG OLED Monitors",
+      "template": "T_overlay",
+      "heading_image": "ASUS ROG\nOLED新5機種",
+      "caption_preview": "【最新映像機材ニュース】\n\nASUSがCES 2027に向けて、ROGブランドの新型OLEDモニター5機種を発表。うち2機種は次世代のTandem QD-OLEDパネルを採用した4Kディスプレイで、写真・映像編集用途でも注目のスペックとなっている。\n\n■ 注目ポイント\n・新型4KモデルはTandem QD-OLEDパネル搭載で発光効率と寿命を改善\n・HDRピーク輝度は最大1,800nitsに到達、",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-24.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-24-220119.jpg"
+      ],
+      "ig_media_id": "18105426233453028",
+      "fb_post_id": "1120701334458496_122138695227301053",
+      "source_url": "https://petapixel.com/2026/12/24/asus-unveils-five-new-bright-and-fast-rog-oled-monitors/",
+      "source": "PetaPixel"
     }
   ]
 }
