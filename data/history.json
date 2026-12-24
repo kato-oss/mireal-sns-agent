@@ -11655,6 +11655,24 @@
       "fb_post_id": "1120701334458496_122138617443301053",
       "source_url": "https://www.dpreview.com/articles/the-2026-photography-gear-dpreview-readers-want-most/",
       "source": "DPReview"
+    },
+    {
+      "timestamp": "2026-12-24T03:07:22Z",
+      "date": "2026-12-24",
+      "weekday": "木",
+      "week_num": 4,
+      "pillar": "D",
+      "format": "F3",
+      "theme": "「撮影〜納品早回し」",
+      "template": "T_overlay",
+      "heading_image": "撮影から納品まで\n早回しで全部見せます",
+      "caption_preview": "「1日で動画って、本当に間に合うの?」\nよく聞かれる質問です。\n\n今回は、ONE DAY PROMOTION の1日を30秒の早回しリールにまとめました。\n\n【朝 9:00】機材チェック、撮影先へ出発\n現場に合わせた最小構成の機材を選定。カメラ・照明・音声、必要なものだけを素早くセットできるよう事前準備しています。\n\n【10:00〜13:00】ヒアリング & 撮影\n到着後すぐ、台本を元に最終確認。",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-24.jpg",
+      "bgs_used": [
+        "bg-026.jpg"
+      ],
+      "ig_media_id": "18054221255830036",
+      "fb_post_id": "1120701334458496_122138657013301053"
     }
   ]
 }
