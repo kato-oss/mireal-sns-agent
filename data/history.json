@@ -11673,6 +11673,26 @@
       ],
       "ig_media_id": "18054221255830036",
       "fb_post_id": "1120701334458496_122138657013301053"
+    },
+    {
+      "timestamp": "2026-12-24T07:12:45Z",
+      "date": "2026-12-24",
+      "weekday": "木",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: From Capture to Final Cut: A Smarter Post-Production Workflo",
+      "template": "T_softbg",
+      "heading_image": "撮影から仕上げまで\nLUMIXで完結する",
+      "caption_preview": "【最新映像機材ニュース】\n\nNoFilmSchoolがLUMIXのプロ向けミラーレス3機種を軸にした、撮影からポスプロまで一貫したワークフロー構築術を公開。インディー映画制作者や少人数チームにとっての実践的な機材選定ガイドとなっている。\n\n■ 注目ポイント\n・LUMIX SHX1：ボックス型シネマカメラとしてマルチカム収録に対応\n・LUMIX S1II：フルサイズセンサーで映画的ルックと機動力を両",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-24.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-24-161227.jpg"
+      ],
+      "ig_media_id": "18120037112146234",
+      "fb_post_id": "1120701334458496_122138671257301053",
+      "source_url": "https://nofilmschool.com/lumix-production-workflow",
+      "source": "NoFilmSchool"
     }
   ]
 }
