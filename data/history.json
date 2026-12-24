@@ -11713,6 +11713,26 @@
       "fb_post_id": "1120701334458496_122138695227301053",
       "source_url": "https://petapixel.com/2026/12/24/asus-unveils-five-new-bright-and-fast-rog-oled-monitors/",
       "source": "PetaPixel"
+    },
+    {
+      "timestamp": "2026-12-24T17:00:25Z",
+      "date": "2026-12-25",
+      "weekday": "金",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Dutch Court Orders Meta to Halt Smart Glasses Sales Over Pri",
+      "template": "T_overlay",
+      "heading_image": "Metaスマートグラス\n販売停止命令",
+      "caption_preview": "【最新映像機材ニュース】\n\nオランダの裁判所がMetaに対し、カメラ搭載スマートグラスのオランダ国内での販売を即時停止するよう命令した。周囲の人物が知らないうちに録画される可能性があり、プライバシー保護の仕組みが不十分と判断されたため。\n\n■ 注目ポイント\n・カメラ内蔵スマートグラス（Ray-Ban Meta系）が対象\n・録画される側への通知/同意の仕組みが不十分と認定\n・オランダ国内での販売を即",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-24.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-25-020007.jpg"
+      ],
+      "ig_media_id": "18132205303909388",
+      "fb_post_id": "1120701334458496_122138712489301053",
+      "source_url": "https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/",
+      "source": "PetaPixel"
     }
   ]
 }
