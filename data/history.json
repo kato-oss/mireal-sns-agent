@@ -11779,6 +11779,26 @@
       "fb_post_id": "1120701334458496_122138765259301053",
       "source_url": "https://www.newsshooter.com/2026/12/24/asus-announced-5-new-rog-oled-monitors/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-25T12:54:02Z",
+      "date": "2026-12-25",
+      "weekday": "金",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Festive Film Friday: The Best Color Films to Fill Your Chris",
+      "template": "T_softbg",
+      "heading_image": "色で綴る、\nクリスマスの記憶",
+      "caption_preview": "【最新映像機材ニュース】\n\nPetaPixelが新企画「Color Film Friday」をスタート。クリスマスに合わせ、現行で入手できるカラーフィルム全種類を一気にレビューする特集です。\n\n■ 注目ポイント\n・Kodak Portra 160/400/800、Ektar 100 などプロ定番の35mm/120フィルムを網羅\n・Polaroidインスタントフィルム、Fujifilm系の在庫ストッ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-25.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-25-215349.jpg"
+      ],
+      "ig_media_id": "17995937501866150",
+      "fb_post_id": "1120701334458496_122138786325301053",
+      "source_url": "https://petapixel.com/2026/12/25/festive-film-friday-the-best-color-films-to-fill-your-christmas-stocking/",
+      "source": "PetaPixel"
     }
   ]
 }
