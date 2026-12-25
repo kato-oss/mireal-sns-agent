@@ -11733,6 +11733,32 @@
       "fb_post_id": "1120701334458496_122138712489301053",
       "source_url": "https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/",
       "source": "PetaPixel"
+    },
+    {
+      "timestamp": "2026-12-25T02:58:38Z",
+      "date": "2026-12-25",
+      "weekday": "金",
+      "week_num": 4,
+      "pillar": "C",
+      "format": "F2",
+      "theme": "「次の四半期、動画始めませんか」",
+      "template": "T_campaign",
+      "heading_image": "次の四半期、\n動画を始めるなら¥98,000から",
+      "caption_preview": "「来期こそ、動画をやろう」\nそう思ったまま、気づけば四半期が終わっていた。\n\n私たちMIREALが出会ってきた中小企業のマーケ担当者さんの、かなりの割合がこのパターンです。\n\n理由はいつも同じ。\n・見積もりを取ると60〜80万円\n・制作に2〜4週間かかる\n・企画書のやり取りだけで消耗する\n\nこれでは、始まるものも始まりません。\n\nだから私たちは、ONE DAY PROMOTIONという形に振り切り",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-25.jpg",
+      "bgs_used": [
+        "bg-013.jpg",
+        "bg-006.jpg",
+        "bg-036.jpg",
+        "bg-091.jpg",
+        "bg-020.jpg",
+        "bg-038.jpg",
+        "bg-083.jpg",
+        "bg-017.jpg",
+        "bg-069.jpg"
+      ],
+      "ig_media_id": "18126251960327637",
+      "fb_post_id": "1120701334458496_122138748405301053"
     }
   ]
 }
