@@ -11759,6 +11759,26 @@
       ],
       "ig_media_id": "18126251960327637",
       "fb_post_id": "1120701334458496_122138748405301053"
+    },
+    {
+      "timestamp": "2026-12-25T07:31:12Z",
+      "date": "2026-12-25",
+      "weekday": "金",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: ASUS announced 5 new ROG OLED Monitors",
+      "template": "T_overlay",
+      "heading_image": "ASUS ROGから\nOLED新型5機種",
+      "caption_preview": "【最新映像機材ニュース】\n\nASUSがROG(Republic of Gamers)ブランドから新型OLEDモニター5機種を発表。31.5インチ4Kのフラッグシップから26.5インチQHDまで幅広いラインナップで、カラーグレーディングや編集用途でも注目を集めそうです。\n\n■ 注目ポイント\n・31.5インチ PG32UCDN / XG32UCDMG は4K Tandem RGB QD-OLEDパネル",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-25.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-25-163057.jpg"
+      ],
+      "ig_media_id": "18104460971690642",
+      "fb_post_id": "1120701334458496_122138765259301053",
+      "source_url": "https://www.newsshooter.com/2026/12/24/asus-announced-5-new-rog-oled-monitors/",
+      "source": "Newsshooter"
     }
   ]
 }
