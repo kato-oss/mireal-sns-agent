@@ -11799,6 +11799,26 @@
       "fb_post_id": "1120701334458496_122138786325301053",
       "source_url": "https://petapixel.com/2026/12/25/festive-film-friday-the-best-color-films-to-fill-your-christmas-stocking/",
       "source": "PetaPixel"
+    },
+    {
+      "timestamp": "2026-12-25T17:01:03Z",
+      "date": "2026-12-26",
+      "weekday": "土",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: 100 Ideas for Movies About Santa Claus",
+      "template": "T_softbg",
+      "heading_image": "サンタ映画、\n100の企画書",
+      "caption_preview": "【最新映像機材ニュース】\n\nNoFilmSchoolが「サンタクロースを題材にした映画のアイデア100本」を公開。パブリックドメイン化されたキャラクターを活用し、脚本家・映像クリエイター向けに企画発想のヒントを提示する記事です。\n\n■ 注目ポイント\n・サンタは世界中に認知された神話的キャラで、設定説明(エクスポジション)を省略できる利点\n・ファミリー大作からコージーロマコメ、サイコスリラーまで4象",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-25.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-26-020047.jpg"
+      ],
+      "ig_media_id": "18032094974920826",
+      "fb_post_id": "1120701334458496_122138806131301053",
+      "source_url": "https://nofilmschool.com/ideas-for-movies-about-santa",
+      "source": "NoFilmSchool"
     }
   ]
 }
