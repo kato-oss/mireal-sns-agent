@@ -11819,6 +11819,24 @@
       "fb_post_id": "1120701334458496_122138806131301053",
       "source_url": "https://nofilmschool.com/ideas-for-movies-about-santa",
       "source": "NoFilmSchool"
+    },
+    {
+      "timestamp": "2026-12-26T02:52:00Z",
+      "date": "2026-12-26",
+      "weekday": "土",
+      "week_num": 4,
+      "pillar": "B",
+      "format": "F1",
+      "theme": "「動画制作の見積もりで騙されないコツ」",
+      "template": "T_listicle",
+      "heading_image": "動画見積もりで\n損する5つの罠",
+      "caption_preview": "「最初は20万円って聞いたのに、最終請求が60万円になった」\n\n動画制作でよくある話です。\n悪意というより、見積もりの書き方が曖昧なまま進んでしまうのが原因。\n\n今回は、見積もりを受け取ったら必ず確認したい5つのポイントをまとめました。\n\n1. 撮影日数と「超過時の追加費用」が書かれているか\n→ 1日の予定が延びた瞬間に、半日あたり数万円の追加が発生することがあります。\n\n2. 修正回数の上限\n→",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-26.jpg",
+      "bgs_used": [
+        "bg-076.jpg"
+      ],
+      "ig_media_id": "18002293365029225",
+      "fb_post_id": "1120701334458496_122138838729301053"
     }
   ]
 }
