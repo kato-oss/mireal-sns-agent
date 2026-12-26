@@ -11877,6 +11877,26 @@
       "fb_post_id": "1120701334458496_122138873157301053",
       "source_url": "https://www.cined.com/fcc-bans-import-sale-xtra-cameras-wavego-drones/",
       "source": "CineD"
+    },
+    {
+      "timestamp": "2026-12-26T15:59:53Z",
+      "date": "2026-12-27",
+      "weekday": "日",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: The most helpful updates in Windows 11's December patch",
+      "template": "T_overlay",
+      "heading_image": "Win11 12月更新\n編集効率が向上",
+      "caption_preview": "【最新映像機材ニュース】\n\nMicrosoftがWindows 11の12月パッチを配信。編集ワークフローに直結するUI高速化や操作効率化が盛り込まれ、PCで作業する映像クリエイターにも地味に効いてくる内容になっている。\n\n■ 注目ポイント\n・エクスプローラやスタートメニューの応答速度改善でファイル管理のストレスを軽減\n・設定画面やタスクバー周りのクリック数を削減する細かな導線改善\n・一方で依然と",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-26.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-27-005941.jpg"
+      ],
+      "ig_media_id": "18126923851995281",
+      "fb_post_id": "1120701334458496_122138891823301053",
+      "source_url": "https://www.engadget.com/2352550/most-helpful-updates-windows-11-december-patch/",
+      "source": "Engadget"
     }
   ]
 }
