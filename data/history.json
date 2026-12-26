@@ -11837,6 +11837,26 @@
       ],
       "ig_media_id": "18002293365029225",
       "fb_post_id": "1120701334458496_122138838729301053"
+    },
+    {
+      "timestamp": "2026-12-26T07:04:26Z",
+      "date": "2026-12-26",
+      "weekday": "土",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: LG UltraFine evo AI 40U990C-W 39.7-inch 5K2K Curved Monitor",
+      "template": "T_overlay",
+      "heading_image": "LGが39.7型\n5K2K湾曲を発表",
+      "caption_preview": "【最新映像機材ニュース】\n\nLGが「UltraFine evo AI」シリーズの新モデル、39.7インチ湾曲ウルトラワイドモニター「40U990C-W」を発表。5120×2160の5K2K解像度により、4K UHD相当のワークスペースと各種ツール類を横並びで配置できる、編集/カラーグレーディング向けの大画面ディスプレイです。\n\n■ 注目ポイント\n・39.7インチ 5K2K (5120×2160) ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-26.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-26-160411.jpg"
+      ],
+      "ig_media_id": "18085414103397743",
+      "fb_post_id": "1120701334458496_122138853093301053",
+      "source_url": "https://www.newsshooter.com/2026/12/25/lg-ultrafine-evo-ai-40u990c-w-39-7-inch-5k2k-curved-monitor/",
+      "source": "Newsshooter"
     }
   ]
 }
