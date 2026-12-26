@@ -11857,6 +11857,26 @@
       "fb_post_id": "1120701334458496_122138853093301053",
       "source_url": "https://www.newsshooter.com/2026/12/25/lg-ultrafine-evo-ai-40u990c-w-39-7-inch-5k2k-curved-monitor/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-26T12:12:55Z",
+      "date": "2026-12-26",
+      "weekday": "土",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: FCC Bans Import and Sale of XTRA Cameras and WaveGo Drones",
+      "template": "T_overlay",
+      "heading_image": "米FCCが輸入販売\n禁止を最終決定",
+      "caption_preview": "【最新映像機材ニュース】\n\n米連邦通信委員会(FCC)が、XTRAカメラおよびWaveGo Tech製ドローン(SKYROVER S1/X1)の輸入・広告・流通・販売を禁止する最終決定を発表。FCCが「DJIホワイトラベル事業者」と位置づける他7ブランド、農業用ドローンのXAGも対象に含まれます。\n\n■ 注目ポイント\n・連邦官報掲載から60日後に発効\n・米国内の在庫販売も禁止対象\n・すでに所有して",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-26.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-26-211243.jpg"
+      ],
+      "ig_media_id": "18114670778206142",
+      "fb_post_id": "1120701334458496_122138873157301053",
+      "source_url": "https://www.cined.com/fcc-bans-import-sale-xtra-cameras-wavego-drones/",
+      "source": "CineD"
     }
   ]
 }
