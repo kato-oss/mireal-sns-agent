@@ -11917,6 +11917,26 @@
       "fb_post_id": "1120701334458496_122138944593301053",
       "source_url": "https://www.newsshooter.com/2026/12/26/save-800-usd-on-the-dell-ultrasharp-39-7-5k-hdr-120hz-curved-thunderbolt-hub-monitor/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-27T12:26:30Z",
+      "date": "2026-12-27",
+      "weekday": "日",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Save $145 USD on the Delkin Devices 512GB POWER 4.0 CFexpres",
+      "template": "T_overlay",
+      "heading_image": "Delkin 512GB\nCFe 大幅値下げ",
+      "caption_preview": "【最新映像機材ニュース】\n\nDelkin Devices の 512GB POWER 4.0 CFexpress Type B メモリーカードが $145 USD オフとなり、$294.99 USD で購入可能に。RAW撮影や高速連写、8K/高ビットレート動画収録に対応するプロ向けストレージです。\n\n■ 注目ポイント\n・CFexpress 4.0 (PCIe Gen4) 対応の高速カード\n・RAW",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-27.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-27-212617.jpg"
+      ],
+      "ig_media_id": "17911199514606099",
+      "fb_post_id": "1120701334458496_122138963871301053",
+      "source_url": "https://www.newsshooter.com/2026/12/26/save-145-usd-on-the-delkin-devices-512gb-power-4-0-cfexpress-type-b-memory-card/",
+      "source": "Newsshooter"
     }
   ]
 }
