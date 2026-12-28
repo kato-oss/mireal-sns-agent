@@ -12023,6 +12023,26 @@
       "fb_post_id": "1120701334458496_122139074607301053",
       "source_url": "https://www.engadget.com/2354286/facetime-common-problems-and-fixes/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-28T20:36:20Z",
+      "date": "2026-12-29",
+      "weekday": "火",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: The Glossary of Architectural & Spatial Terms for Screenwrit",
+      "template": "T_softbg",
+      "heading_image": "脚本家のための\n建築用語集",
+      "caption_preview": "【最新映像制作ニュース】\n\nNoFilmSchoolが脚本家向けに「建築・空間用語集」を公開。シナリオのト書きで「彼女は廊下を走る」「大きな部屋に入る」といった平板な描写を繰り返してしまう問題に対し、正確で喚起力のある建築語彙を整理したリファレンス記事です。\n\n■ 注目ポイント\n・Foyer / Vestibule / Atrium など玄関・吹き抜け系の使い分け\n・Mezzanine / Log",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-28.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-29-053601.jpg"
+      ],
+      "ig_media_id": "17982472088965333",
+      "fb_post_id": "1120701334458496_122139098151301053",
+      "source_url": "https://nofilmschool.com/architectural-spatial-terms-for-screenwriting",
+      "source": "NoFilmSchool"
     }
   ]
 }
