@@ -11957,6 +11957,32 @@
       "fb_post_id": "1120701334458496_122138980905301053",
       "source_url": "https://www.engadget.com/2353357/bios-pc-update-should-you-do-it-worth-the-risk/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-28T02:45:49Z",
+      "date": "2026-12-28",
+      "weekday": "月",
+      "week_num": 4,
+      "pillar": "B",
+      "format": "F2",
+      "theme": "「他社見積もりと比べてください」",
+      "template": "T_campaign",
+      "heading_image": "見積もりを並べて¥98,000と比較",
+      "caption_preview": "「動画1本つくるのに、いくらが適正なの?」\n\nこれ、中小企業のマーケ担当者から一番よく聞かれる質問です。\n\n私たちMIREALの答えはシンプルで、\n「他社さんの見積もりと、並べて比べてください」。\n\n比較してほしいのは、金額の大小ではありません。\n見積書の中身の「透明さ」です。\n\nよくある見積もりに潜む項目:\n・企画構成費\n・ディレクション費\n・撮影スタッフ人件費\n・機材費\n・編集費\n・MA(音響",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-28.jpg",
+      "bgs_used": [
+        "bg-045.jpg",
+        "bg-006.jpg",
+        "bg-088.jpg",
+        "bg-028.jpg",
+        "bg-001.jpg",
+        "bg-022.jpg",
+        "bg-095.jpg",
+        "bg-094.jpg",
+        "bg-049.jpg"
+      ],
+      "ig_media_id": "18033265670923334",
+      "fb_post_id": "1120701334458496_122139015357301053"
     }
   ]
 }
