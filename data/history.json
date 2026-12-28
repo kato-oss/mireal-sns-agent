@@ -12003,6 +12003,26 @@
       "fb_post_id": "1120701334458496_122139042789301053",
       "source_url": "https://www.newsshooter.com/2026/12/27/save-910-usd-on-the-colbor-cl600-bi-color-led-monolight/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-28T15:15:51Z",
+      "date": "2026-12-29",
+      "weekday": "火",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Common problems with FaceTime and how to fix them",
+      "template": "T_listicle",
+      "heading_image": "FaceTime不具合を\n解決する対処法",
+      "caption_preview": "【最新映像機材ニュース】\n\nEngadgetがApple純正ビデオ通話アプリ「FaceTime」のよくあるトラブルと解決策をまとめた記事を公開。リモート撮影の打ち合わせやクライアントとの素材確認でFaceTimeを使う映像クリエイターも多く、押さえておきたいトピック。\n\n■ 注目ポイント\n・接続できない/呼び出し音が鳴らない場合の対処 (Apple IDサインイン、日付と時刻の自動設定、通信環境の",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-28.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-29-001534.jpg"
+      ],
+      "ig_media_id": "18121809386024237",
+      "fb_post_id": "1120701334458496_122139074607301053",
+      "source_url": "https://www.engadget.com/2354286/facetime-common-problems-and-fixes/",
+      "source": "Engadget"
     }
   ]
 }
