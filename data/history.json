@@ -11983,6 +11983,26 @@
       ],
       "ig_media_id": "18033265670923334",
       "fb_post_id": "1120701334458496_122139015357301053"
+    },
+    {
+      "timestamp": "2026-12-28T07:53:18Z",
+      "date": "2026-12-28",
+      "weekday": "月",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Save $910 USD on the COLBOR CL600 Bi-Color LED Monolight",
+      "template": "T_overlay",
+      "heading_image": "COLBOR CL600\n$910オフで登場",
+      "caption_preview": "【最新映像機材ニュース】\n\nCOLBOR CL600 Bi-Color LED Monolightが$910 USDの大幅値下げで、$389 USDで購入可能に。コスパ重視の映像照明として注目を集めている1台です。\n\n■ 注目ポイント\n・2700-6500Kのバイカラー対応COB LEDで、色温度を自在に調整可能\n・CRI 97の高演色性で、肌色や素材の色を正確に再現\n・600W相当の出力で、3.",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-28.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-28-165303.jpg"
+      ],
+      "ig_media_id": "17984301279156672",
+      "fb_post_id": "1120701334458496_122139042789301053",
+      "source_url": "https://www.newsshooter.com/2026/12/27/save-910-usd-on-the-colbor-cl600-bi-color-led-monolight/",
+      "source": "Newsshooter"
     }
   ]
 }
