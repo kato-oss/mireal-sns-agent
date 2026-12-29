@@ -12061,6 +12061,26 @@
       ],
       "ig_media_id": "18143264026635279",
       "fb_post_id": "1120701334458496_122139122529301053"
+    },
+    {
+      "timestamp": "2026-12-29T07:59:10Z",
+      "date": "2026-12-29",
+      "weekday": "火",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Save $700 USD on the Apple Mac Studio with M4 Max",
+      "template": "T_overlay",
+      "heading_image": "Mac Studio M4 Max\n$700オフで登場",
+      "caption_preview": "【最新映像機材ニュース】\n\nApple Mac Studio (M4 Max搭載モデル) が$700オフの$1,799 USDで販売中。映像編集用デスクトップとしてコストパフォーマンスが大きく向上した。\n\n■ 注目ポイント\n・M4 Max 14コアCPU搭載、プロの編集ワークロードに対応\n・36GBユニファイドメモリで4K/8Kマルチカム編集も余裕\n・512GB SSD + コンパクト筐体、デスク",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-29.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-29-165857.jpg"
+      ],
+      "ig_media_id": "18105770186430784",
+      "fb_post_id": "1120701334458496_122139136467301053",
+      "source_url": "https://www.newsshooter.com/2026/12/28/save-700-usd-on-the-apple-mac-studio-with-m4-max/",
+      "source": "Newsshooter"
     }
   ]
 }
