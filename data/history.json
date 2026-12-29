@@ -12081,6 +12081,26 @@
       "fb_post_id": "1120701334458496_122139136467301053",
       "source_url": "https://www.newsshooter.com/2026/12/28/save-700-usd-on-the-apple-mac-studio-with-m4-max/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-29T14:19:59Z",
+      "date": "2026-12-29",
+      "weekday": "火",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: 5 smartphone releases you can expect in 2027",
+      "template": "T_listicle",
+      "heading_image": "2027年に登場予想\n注目スマホ厳選",
+      "caption_preview": "【最新ガジェットニュース】\n\nEngadgetが2027年に登場が予想されるスマートフォン5機種を特集。折りたたみiPhone初号機を含む、来年の注目フラッグシップが出揃いつつあります。※現時点では噂・リーク情報を含みます。\n\n■ 注目ポイント\n・初の折りたたみiPhone「iPhone Fold」登場の噂。Appleがようやくフォルダブル市場に参入か\n・Samsung Galaxy S27シリー",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-29.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-29-231947.jpg"
+      ],
+      "ig_media_id": "18133878520870998",
+      "fb_post_id": "1120701334458496_122139164877301053",
+      "source_url": "https://www.engadget.com/2358549/expected-smartphone-releases-in-2027/",
+      "source": "Engadget"
     }
   ]
 }
