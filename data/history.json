@@ -12101,6 +12101,26 @@
       "fb_post_id": "1120701334458496_122139164877301053",
       "source_url": "https://www.engadget.com/2358549/expected-smartphone-releases-in-2027/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-29T17:41:13Z",
+      "date": "2026-12-30",
+      "weekday": "水",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: USGS Cameras Captured Record-Setting Kīlauea Volcanic Erupti",
+      "template": "T_overlay",
+      "heading_image": "キラウエア\n史上最短噴火",
+      "caption_preview": "【最新映像機材ニュース】\n\n米地質調査所(USGS)の定点カメラが、ハワイ・キラウエア火山の記録的な噴火を捉えた。12月28日の噴火はわずか2時間で終息し、継続中の噴火シーケンスにおける「最短ファウンテン噴火」として記録。同時にピーク時の溶岩噴出率は過去最高を記録した。\n\n■ 注目ポイント\n・USGSの無人定点カメラによる24時間連続監視体制\n・わずか2時間の噴火を高フレームレートで記録\n・溶岩噴",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-29.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-30-024058.jpg"
+      ],
+      "ig_media_id": "17949043926400229",
+      "fb_post_id": "1120701334458496_122139179055301053",
+      "source_url": "https://petapixel.com/2026/12/29/usgs-cameras-captured-record-setting-kilauea-volcanic-eruption/",
+      "source": "PetaPixel"
     }
   ]
 }
