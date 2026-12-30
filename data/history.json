@@ -12139,6 +12139,26 @@
       ],
       "ig_media_id": "18123727288797378",
       "fb_post_id": "1120701334458496_122139232575301053"
+    },
+    {
+      "timestamp": "2026-12-30T07:45:21Z",
+      "date": "2026-12-30",
+      "weekday": "水",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Save $600 USD on the FotodioX Pro FACTOR Radius2 2×2′ Curved",
+      "template": "T_overlay",
+      "heading_image": "Radius2 が\n$600 OFF で登場",
+      "caption_preview": "【最新映像機材ニュース】\n\nFotodioX Pro FACTOR Radius2 2×2' Curved Bi-Color Dimmable LED Studio Light が $600 OFF の $299.95 USD でセール中。グリーンバック撮影やマルチカム、VRキャプチャ、広角ショットに適した湾曲パネル型のスタジオライトです。\n\n■ 注目ポイント\n・2×2フィートの大型湾曲パネルで広",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-30.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-30-164501.jpg"
+      ],
+      "ig_media_id": "18121552676167796",
+      "fb_post_id": "1120701334458496_122139245325301053",
+      "source_url": "https://www.newsshooter.com/2026/12/29/save-600-usd-on-the-fotodiox-pro-factor-radius2-2x2-curved-bi-color-dimmable-led-studio-light/",
+      "source": "Newsshooter"
     }
   ]
 }
