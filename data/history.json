@@ -12159,6 +12159,26 @@
       "fb_post_id": "1120701334458496_122139245325301053",
       "source_url": "https://www.newsshooter.com/2026/12/29/save-600-usd-on-the-fotodiox-pro-factor-radius2-2x2-curved-bi-color-dimmable-led-studio-light/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-30T13:29:40Z",
+      "date": "2026-12-30",
+      "weekday": "水",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Will Face ID ever be available on Mac? (And why it isn't alr",
+      "template": "T_overlay",
+      "heading_image": "MacにFace IDは\nなぜ来ないのか",
+      "caption_preview": "【最新映像機材ニュース】\n\niPhoneでは標準搭載のFace IDが、なぜWebカメラ内蔵のMacBookには未だに来ないのか。Engadgetがその技術的背景と今後の可能性を解説しています。\n\n■ 注目ポイント\n・Face IDはTrueDepthカメラによる赤外線ドットプロジェクション認証で、通常のFaceTime HDカメラでは代替不可\n・MacBookのディスプレイは薄型化が進み、Tru",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-30.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-30-222921.jpg"
+      ],
+      "ig_media_id": "18118157063622649",
+      "fb_post_id": "1120701334458496_122139269985301053",
+      "source_url": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/",
+      "source": "Engadget"
     }
   ]
 }
