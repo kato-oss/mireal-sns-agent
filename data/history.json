@@ -12179,6 +12179,26 @@
       "fb_post_id": "1120701334458496_122139269985301053",
       "source_url": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-30T17:26:52Z",
+      "date": "2026-12-31",
+      "weekday": "木",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Writing Habits That'll Last Past January",
+      "template": "T_softbg",
+      "heading_image": "書き続ける人が\n脚本を完成させる",
+      "caption_preview": "【最新映像機材ニュース】\n\nNoFilmSchoolが「1月を過ぎても続く執筆習慣」をテーマにした記事を公開。年始にジムが混雑してすぐ閑散とするように、脚本執筆の目標も失速しがち。長続きさせるための具体策が語られています。\n\n■ 注目ポイント\n・新年の意気込みだけに頼らない、小さく始める習慣化アプローチ\n・「毎日1ページ」など達成可能な目標設定で継続率を上げる\n・脚本家志望・現役問わず、2027年",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-30.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-31-022634.jpg"
+      ],
+      "ig_media_id": "18022691021986855",
+      "fb_post_id": "1120701334458496_122139290865301053",
+      "source_url": "https://nofilmschool.com/writing-habits-past-january",
+      "source": "NoFilmSchool"
     }
   ]
 }
