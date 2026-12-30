@@ -12121,6 +12121,24 @@
       "fb_post_id": "1120701334458496_122139179055301053",
       "source_url": "https://petapixel.com/2026/12/29/usgs-cameras-captured-record-setting-kilauea-volcanic-eruption/",
       "source": "PetaPixel"
+    },
+    {
+      "timestamp": "2026-12-30T03:23:52Z",
+      "date": "2026-12-30",
+      "weekday": "水",
+      "week_num": 4,
+      "pillar": "A",
+      "format": "F1",
+      "theme": "「動画依頼の流れ全部見せ」",
+      "template": "T_overlay",
+      "heading_image": "問い合わせから\n納品まで1営業日",
+      "caption_preview": "「動画を頼むって、何から始めればいいの?」\n\nはじめて動画制作を依頼するとき、一番の不安は「流れが分からない」こと。\n私たち MIREAL の ONE DAY PROMOTION は、問い合わせから納品までを1営業日で完結させます。\n\n今日はその全ステップを公開します。\n\n―― ONE DAY の流れ ――\n\n1. 問い合わせ(前日まで)\n フォームから業種・用途・希望納期を送るだけ。ヒアリングは",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-30.jpg",
+      "bgs_used": [
+        "bg-026.jpg"
+      ],
+      "ig_media_id": "18123727288797378",
+      "fb_post_id": "1120701334458496_122139232575301053"
     }
   ]
 }
