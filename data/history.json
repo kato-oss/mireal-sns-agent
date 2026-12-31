@@ -12235,6 +12235,26 @@
       "fb_post_id": "1120701334458496_122139351351301053",
       "source_url": "https://www.newsshooter.com/2026/12/30/panterla-an-open-machine-for-developing-film-at-home/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2026-12-31T13:44:27Z",
+      "date": "2026-12-31",
+      "weekday": "木",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Google picked the wrong year to try premium laptops again",
+      "template": "T_softbg",
+      "heading_image": "Google、再びの\nプレミアム挑戦",
+      "caption_preview": "【最新映像機材ニュース】\n\nGoogleがプレミアムノートPC市場に再参入する「Googlebook」を2026年に投入したことについて、Engadgetが「タイミングが最悪」と論じる記事を掲載。AppleのMacBook Neo発表と経済環境の悪化が重なり、厳しい船出となっている。\n\n■ 注目ポイント\n・Googleがプレミアムノート市場に再挑戦（Pixelbook以来）\n・同時期にApple ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-31.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-31-224410.jpg"
+      ],
+      "ig_media_id": "18404342716161789",
+      "fb_post_id": "1120701334458496_122139381081301053",
+      "source_url": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/",
+      "source": "Engadget"
     }
   ]
 }
