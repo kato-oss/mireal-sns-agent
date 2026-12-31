@@ -12215,6 +12215,26 @@
       "bgs_used": [],
       "ig_media_id": "18085621526733424",
       "fb_post_id": "1120701334458496_122139336957301053"
+    },
+    {
+      "timestamp": "2026-12-31T07:47:55Z",
+      "date": "2026-12-31",
+      "weekday": "木",
+      "week_num": 4,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: PanterLA: an open machine for developing film at home",
+      "template": "T_overlay",
+      "heading_image": "自宅でフィルム現像\nオープンソース機器",
+      "caption_preview": "【最新映像機材ニュース】\n\nフィルム写真・映画撮影の愛好家に向けた、オープンソースの自宅用フィルム現像マシン「PanterLA」が公開されました。低コストかつ高品質に、自宅でフィルム現像を完結させることを目的に開発された機器です。\n\n■ 注目ポイント\n・白黒 / C-41 / E-6 / ECN-2 の各現像プロセスに対応\n・35mm、120フィルムなど複数フォーマットをサポート\n・JOBO 15",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-31.jpg",
+      "bgs_used": [
+        "news_bg/2026-12-31-164740.jpg"
+      ],
+      "ig_media_id": "18085241135733686",
+      "fb_post_id": "1120701334458496_122139351351301053",
+      "source_url": "https://www.newsshooter.com/2026/12/30/panterla-an-open-machine-for-developing-film-at-home/",
+      "source": "Newsshooter"
     }
   ]
 }
