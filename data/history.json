@@ -12255,6 +12255,26 @@
       "fb_post_id": "1120701334458496_122139381081301053",
       "source_url": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/",
       "source": "Engadget"
+    },
+    {
+      "timestamp": "2026-12-31T17:41:59Z",
+      "date": "2027-01-01",
+      "weekday": "金",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Discover a Typo in Your Finished Master? This Digital Insert",
+      "template": "T_overlay",
+      "heading_image": "完パケの誤字を\n部分差し替えで即修正",
+      "caption_preview": "【最新映像機材ニュース】\n\n完パケ後に誤字や小さなミスを発見——。編集者なら誰もが経験する冷や汗の瞬間に、新たな解決策が登場。PixelToolsから「Hot/Splice」が発表されました。\n\n■ 注目ポイント\n・完成したマスターに対して部分的なインサート編集が可能\n・全体を書き出し直さず、該当箇所のみを差し替える\n・PixelToolsのツールライン新ラインナップとして登場\n\n■ なぜ注目すべ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2026-12-31.jpg",
+      "bgs_used": [
+        "news_bg/2027-01-01-024144.jpg"
+      ],
+      "ig_media_id": "18039749156909872",
+      "fb_post_id": "1120701334458496_122139405915301053",
+      "source_url": "https://nofilmschool.com/pixeltools-hot-splice",
+      "source": "NoFilmSchool"
     }
   ]
 }
