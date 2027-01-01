@@ -12351,6 +12351,26 @@
       "fb_post_id": "1120701334458496_122139497841301053",
       "source_url": "https://www.provideocoalition.com/lumafold-iphone-light-app-version-1-7/",
       "source": "ProVideoCoalition"
+    },
+    {
+      "timestamp": "2027-01-01T17:55:29Z",
+      "date": "2027-01-02",
+      "weekday": "土",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: One Camera I Want Every Brand to Launch in 2027",
+      "template": "T_softbg",
+      "heading_image": "2027年に出てほしい\nカメラとは",
+      "caption_preview": "【最新映像機材ニュース】\n\nPetaPixelが「2027年に各カメラメーカーから出してほしい1台」をまとめたオピニオン記事を公開。2026年はSony a7R VI、FX5、Canon EOS R8 II、Fujifilm X-T6、Nikon Z70など話題作が続いたが、次の一年に何を期待すべきか、編集部の視点で各ブランドに1機種ずつリクエストしている。\n\n■ 注目ポイント\n・Sony/Can",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2027-01-01.jpg",
+      "bgs_used": [
+        "news_bg/2027-01-02-025512.jpg"
+      ],
+      "ig_media_id": "18165755668513567",
+      "fb_post_id": "1120701334458496_122139512943301053",
+      "source_url": "https://petapixel.com/2027/01/01/one-camera-i-want-every-brand-to-launch-in-2027/",
+      "source": "PetaPixel"
     }
   ]
 }
