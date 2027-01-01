@@ -12313,6 +12313,24 @@
       "fb_post_id": "1120701334458496_122139460851301053",
       "source_url": "https://www.newsshooter.com/2026/12/31/3d-film-parts-tilta-nucleus-m2-hand-unit-ergo-grip/",
       "source": "Newsshooter"
+    },
+    {
+      "timestamp": "2027-01-01T13:01:45Z",
+      "date": "2027-01-01",
+      "weekday": "金",
+      "week_num": 1,
+      "pillar": "R",
+      "format": "RECRUIT",
+      "theme": "クリエイター募集 - ディレクター/カメラマン/編集者/モーショングラファー",
+      "template": "T_overlay",
+      "heading_image": "映像クリエイター\n募集",
+      "caption_preview": "【映像クリエイター募集】\n\nMIREALでは新年の稼働開始にあたり、下記ポジションを募集しています。\n\n■ 今週の重点募集\n・動画編集者\n・モーショングラファー\n※ディレクター／カメラマンも随時受付\n\n■ 働き方\n・案件単位での参加\n・フルリモートOK\n・副業／週末稼働OK\n・全国の案件あり\n\n■ こんな方歓迎\n・実務での編集／MG経験1年以上\n・Premiere Pro／After Effect",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2027-01-01.jpg",
+      "bgs_used": [
+        "bg-023.jpg"
+      ],
+      "ig_media_id": "17902720488682950",
+      "fb_post_id": "1120701334458496_122139490485301053"
     }
   ]
 }
