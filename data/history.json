@@ -12293,6 +12293,26 @@
       ],
       "ig_media_id": "17997849293932805",
       "fb_post_id": "1120701334458496_122139441405301053"
+    },
+    {
+      "timestamp": "2027-01-01T07:59:13Z",
+      "date": "2027-01-01",
+      "weekday": "金",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: 3D Film Parts Tilta Nucleus M2 hand unit ergo grip",
+      "template": "T_overlay",
+      "heading_image": "Tilta N-M2に\nエルゴグリップ登場",
+      "caption_preview": "【最新映像機材ニュース】\n\n3D Film Partsから、Tilta Nucleus M2 ハンドユニット用のエルゴグリップが登場。ハンドユニット背面の既存ネジ穴を使ってボルトオンで装着でき、握りに沿った柔らかいテクスチャパッド付きで、長時間のフォーカス操作をサポートする。\n\n■ 注目ポイント\n・Nucleus M2 ハンドユニットの純正ネジ穴にそのまま固定\n・手の形状に合わせた柔らかいテクスチ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2027-01-01.jpg",
+      "bgs_used": [
+        "news_bg/2027-01-01-165853.jpg"
+      ],
+      "ig_media_id": "18077573426788151",
+      "fb_post_id": "1120701334458496_122139460851301053",
+      "source_url": "https://www.newsshooter.com/2026/12/31/3d-film-parts-tilta-nucleus-m2-hand-unit-ergo-grip/",
+      "source": "Newsshooter"
     }
   ]
 }
