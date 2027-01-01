@@ -1,26 +1,31 @@
 # MIREAL SNS — Insights Summary
 
-_Last updated: 2026-12-31 UTC_
+_Last updated: 2027-01-01 UTC_
 
 ## Account
 
 | Platform | Followers | Reach (1d) | Profile views (1d) | Website clicks (1d) |
 |---|---|---|---|---|
-| **Instagram** @mireal_inc | 431 | 112 | 8 | 2 |
+| **Instagram** @mireal_inc | 432 | 97 | 5 | 0 |
 | **Facebook** MIREAL.Official | 2 | — | — | — |
 
 ## Recent Posts (last 30d)
 
 | Date | Pillar | Template | Reach | Likes | Saved | Comments | Shares |
 |---|---|---|---|---|---|---|---|
+| 2027-01-02 | N | T_softbg | 0 | 0 | 0 | 0 | 0 |
+| 2027-01-01 | N | T_overlay | 2 | 1 | 0 | 0 | 0 |
+| 2027-01-01 | C | T_overlay | 5 | 2 | 0 | 0 | 0 |
+| 2027-01-01 | N | T_overlay | 5 | 0 | 0 | 0 | 0 |
+| 2027-01-01 | R | T_overlay | 2 | 1 | 0 | 0 | 0 |
 | 2027-01-01 | N | T_overlay | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-31 | N | T_softbg | 4 | 1 | 0 | 0 | 0 |
-| 2026-12-31 | D | T_tipcard | 2 | 1 | 0 | 0 | 0 |
-| 2026-12-31 | N | T_overlay | 1 | 1 | 0 | 0 | 0 |
-| 2026-12-31 | N | T_softbg | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-31 | N | T_softbg | 5 | 2 | 0 | 0 | 0 |
+| 2026-12-31 | D | T_tipcard | 4 | 2 | 0 | 0 | 0 |
+| 2026-12-31 | N | T_overlay | 3 | 2 | 0 | 0 | 0 |
+| 2026-12-31 | N | T_softbg | 2 | 0 | 0 | 0 | 0 |
 | 2026-12-30 | N | T_overlay | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-30 | A | T_overlay | 2 | 1 | 0 | 0 | 0 |
-| 2026-12-30 | N | T_overlay | 4 | 0 | 0 | 0 | 0 |
+| 2026-12-30 | A | T_overlay | 3 | 2 | 0 | 0 | 0 |
+| 2026-12-30 | N | T_overlay | 5 | 1 | 0 | 0 | 0 |
 | 2026-12-30 | N | T_overlay | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-29 | N | T_listicle | 4 | 0 | 0 | 0 | 0 |
 | 2026-12-29 | N | T_softbg | 2 | 2 | 0 | 0 | 0 |
@@ -28,7 +33,7 @@ _Last updated: 2026-12-31 UTC_
 | 2026-12-29 | N | T_overlay | 4 | 1 | 0 | 0 | 0 |
 | 2026-12-29 | N | T_listicle | 4 | 1 | 0 | 0 | 0 |
 | 2026-12-28 | N | T_overlay | 3 | 2 | 0 | 0 | 0 |
-| 2026-12-28 | B | T_campaign | 14 | 2 | 0 | 0 | 0 |
+| 2026-12-28 | B | T_campaign | 15 | 2 | 0 | 0 | 0 |
 | 2026-12-28 | N | T_overlay | 6 | 0 | 0 | 0 | 0 |
 | 2026-12-27 | N | T_overlay | 3 | 0 | 0 | 0 | 0 |
 | 2026-12-27 | N | T_overlay | 5 | 1 | 0 | 0 | 0 |
@@ -43,7 +48,7 @@ _Last updated: 2026-12-31 UTC_
 | 2026-12-25 | N | T_softbg | 5 | 1 | 0 | 0 | 0 |
 | 2026-12-24 | N | T_overlay | 6 | 2 | 0 | 0 | 0 |
 | 2026-12-24 | D | T_overlay | 12 | 3 | 0 | 0 | 0 |
-| 2026-12-24 | N | T_softbg | 10 | 2 | 0 | 0 | 0 |
+| 2026-12-24 | N | T_softbg | 12 | 2 | 0 | 0 | 0 |
 | 2026-12-24 | N | T_overlay | 4 | 2 | 0 | 0 | 0 |
 | 2026-12-23 | N | T_softbg | 5 | 0 | 0 | 0 | 0 |
 | 2026-12-23 | A | T_listicle | 15 | 2 | 0 | 0 | 0 |
@@ -56,8 +61,8 @@ _Last updated: 2026-12-31 UTC_
 | 2026-12-21 | N | T_softbg | 10 | 2 | 0 | 0 | 0 |
 | 2026-12-21 | C | T_listicle | 3 | 2 | 0 | 0 | 0 |
 | 2026-12-21 | N | T_overlay | 9 | 2 | 0 | 0 | 0 |
-| 2026-12-21 | N | T_overlay | 22 | 2 | 0 | 0 | 0 |
-| 2026-12-20 | N | T_softbg | 34 | 1 | 0 | 0 | 0 |
+| 2026-12-21 | N | T_overlay | 25 | 3 | 0 | 0 | 0 |
+| 2026-12-20 | N | T_softbg | 37 | 1 | 0 | 0 | 0 |
 | 2026-12-20 | N | T_overlay | 11 | 3 | 0 | 0 | 0 |
 | 2026-12-20 | N | T_overlay | 7 | 2 | 0 | 0 | 0 |
 | 2026-12-19 | N | T_softbg | 5 | 2 | 0 | 0 | 0 |
@@ -67,9 +72,9 @@ _Last updated: 2026-12-31 UTC_
 | 2026-12-18 | N | T_overlay | 6 | 1 | 0 | 0 | 0 |
 | 2026-12-18 | D | T_tipcard | 14 | 1 | 0 | 0 | 0 |
 | 2026-12-18 | N | T_overlay | 3 | 2 | 0 | 0 | 0 |
-| 2026-12-18 | R | T_overlay | 18 | 2 | 1 | 1 | 0 |
+| 2026-12-18 | R | T_overlay | 19 | 2 | 1 | 1 | 0 |
 | 2026-12-18 | N | T_overlay | 4 | 1 | 0 | 0 | 0 |
-| 2026-12-17 | N | T_overlay | 12 | 1 | 0 | 0 | 0 |
+| 2026-12-17 | N | T_overlay | 13 | 1 | 0 | 0 | 0 |
 | 2026-12-17 | N | T_overlay | 6 | 2 | 0 | 0 | 0 |
 | 2026-12-17 | A | T_campaign | 10 | 2 | 0 | 0 | 0 |
 | 2026-12-17 | N | T_softbg | 5 | 2 | 0 | 0 | 0 |
@@ -84,7 +89,7 @@ _Last updated: 2026-12-31 UTC_
 | 2026-12-15 | N | T_overlay | 27 | 2 | 0 | 0 | 0 |
 | 2026-12-15 | N | T_overlay | 9 | 2 | 0 | 0 | 0 |
 | 2026-12-14 | N | T_overlay | 8 | 2 | 0 | 0 | 0 |
-| 2026-12-14 | N | T_overlay | 23 | 2 | 0 | 0 | 0 |
+| 2026-12-14 | N | T_overlay | 24 | 2 | 0 | 0 | 0 |
 | 2026-12-14 | D | T_listicle | 10 | 1 | 0 | 0 | 0 |
 | 2026-12-13 | N | T_softbg | 13 | 0 | 0 | 0 | 0 |
 | 2026-12-13 | N | T_softbg | 10 | 2 | 0 | 0 | 0 |
@@ -119,18 +124,15 @@ _Last updated: 2026-12-31 UTC_
 | 2026-12-05 | N | T_overlay | 10 | 2 | 0 | 0 | 0 |
 | 2026-12-04 | C | T_overlay | 5 | 2 | 0 | 0 | 0 |
 | 2026-12-04 | N | T_overlay | 11 | 1 | 0 | 0 | 0 |
-| 2026-12-04 | N | T_softbg | 76 | 0 | 0 | 0 | 0 |
+| 2026-12-04 | N | T_softbg | 79 | 0 | 0 | 0 | 0 |
 | 2026-12-04 | C | T_overlay | 8 | 2 | 0 | 0 | 0 |
 | 2026-12-04 | R | T_overlay | 16 | 4 | 0 | 0 | 0 |
-| 2026-12-03 | B | T_campaign | 32 | 2 | 0 | 0 | 0 |
 | 2026-12-03 | N | T_overlay | 11 | 2 | 0 | 0 | 0 |
-| 2026-12-03 | N | T_overlay | 102 | 4 | 1 | 0 | 0 |
-| 2026-12-03 | N | T_overlay | 58 | 3 | 0 | 0 | 0 |
-| 2026-12-02 | N | T_overlay | 15 | 2 | 0 | 0 | 0 |
-| 2026-12-02 | N | T_overlay | 30 | 3 | 0 | 0 | 0 |
+| 2026-12-03 | N | T_overlay | 104 | 4 | 1 | 0 | 0 |
+| 2026-12-03 | N | T_overlay | 62 | 3 | 0 | 0 | 0 |
 
 ### 🏆 Top 3 by reach
 
-1. **2026-12-03** (N-T_overlay) — reach **102**, saved 1, likes 4
-2. **2026-12-04** (N-T_softbg) — reach **76**, saved 0, likes 0
-3. **2026-12-03** (N-T_overlay) — reach **58**, saved 0, likes 3
+1. **2026-12-03** (N-T_overlay) — reach **104**, saved 1, likes 4
+2. **2026-12-04** (N-T_softbg) — reach **79**, saved 0, likes 0
+3. **2026-12-03** (N-T_overlay) — reach **62**, saved 0, likes 3
