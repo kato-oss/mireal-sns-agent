@@ -12331,6 +12331,26 @@
       ],
       "ig_media_id": "17902720488682950",
       "fb_post_id": "1120701334458496_122139490485301053"
+    },
+    {
+      "timestamp": "2027-01-01T14:17:14Z",
+      "date": "2027-01-01",
+      "weekday": "金",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: LumaFold 1.7 Adds Pause Control for iPhone Light Animations",
+      "template": "T_overlay",
+      "heading_image": "LumaFoldに\nポーズ機能追加",
+      "caption_preview": "【最新映像機材ニュース】\n\niPhoneをライトパネル化するアプリ「LumaFold」がv1.7にアップデート。ライトアニメーション再生中に任意のフレームで停止できる「Pause」機能が追加された。App Storeのリリースノートは12月18日付。\n\n■ 注目ポイント\n・アニメーション再生中にタップでポーズ、Resumeで再開\n・特定のフレーム(色/明るさ)で固定して撮影可能に\n・iPhone ",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2027-01-01.jpg",
+      "bgs_used": [
+        "news_bg/2027-01-01-231700.jpg"
+      ],
+      "ig_media_id": "18087801200367564",
+      "fb_post_id": "1120701334458496_122139497841301053",
+      "source_url": "https://www.provideocoalition.com/lumafold-iphone-light-app-version-1-7/",
+      "source": "ProVideoCoalition"
     }
   ]
 }
