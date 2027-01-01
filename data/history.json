@@ -12275,6 +12275,24 @@
       "fb_post_id": "1120701334458496_122139405915301053",
       "source_url": "https://nofilmschool.com/pixeltools-hot-splice",
       "source": "NoFilmSchool"
+    },
+    {
+      "timestamp": "2027-01-01T03:41:32Z",
+      "date": "2027-01-01",
+      "weekday": "金",
+      "week_num": 1,
+      "pillar": "C",
+      "format": "F5",
+      "theme": "「町の整骨院、Instagram用動画を作った話」",
+      "template": "T_overlay",
+      "heading_image": "町の整骨院の\n動画、1日で",
+      "caption_preview": "「うちみたいな小さな整骨院に、動画なんて必要ですか?」\n\nそんなお問い合わせから始まる案件は、実はとても多いです。\n\n今回は、町の整骨院さんがInstagram用の紹介動画を作ったケースをご紹介します(業種イメージをもとにした構成例です)。\n\n【課題】\n・Instagramのフォロワーは300人ほど\n・写真だけの投稿では院の雰囲気が伝わらない\n・新規の予約が月に数件で頭打ち\n・動画制作は60万円と",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2027-01-01.jpg",
+      "bgs_used": [
+        "bg-031.jpg"
+      ],
+      "ig_media_id": "17997849293932805",
+      "fb_post_id": "1120701334458496_122139441405301053"
     }
   ]
 }
