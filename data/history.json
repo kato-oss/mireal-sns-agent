@@ -12387,6 +12387,26 @@
       "bgs_used": [],
       "ig_media_id": "18115494857250144",
       "fb_post_id": "1120701334458496_122139548403301053"
+    },
+    {
+      "timestamp": "2027-01-02T07:38:18Z",
+      "date": "2027-01-02",
+      "weekday": "土",
+      "week_num": 1,
+      "pillar": "N",
+      "format": "NEWS",
+      "theme": "海外ニュース: Snap's $350 million settlement includes increased protection",
+      "template": "T_overlay",
+      "heading_image": "対象外ニュース\n翻案スキップ",
+      "caption_preview": "【最新映像機材ニュース】\n\n本日の記事はSnapchatの和解金・未成年保護に関する法務ニュースであり、映像機材・撮影ガジェット領域の情報ではないため、当アカウントでの翻案対象外とします。\n\n■ 注目ポイント\n・カメラ/レンズ/ジンバル/ライト等の機材情報ではない\n・映像制作ワークフローに直接関わる話題でもない\n・SNSプラットフォームの規制・和解に関する内容\n\n■ なぜ注目すべきか\n当アカウント",
+      "image_url": "https://raw.githubusercontent.com/kato-oss/mireal-sns-agent/main/data/images/generated/2027-01-02.jpg",
+      "bgs_used": [
+        "news_bg/2027-01-02-163759.jpg"
+      ],
+      "ig_media_id": "18136835183480236",
+      "fb_post_id": "1120701334458496_122139561267301053",
+      "source_url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+      "source": "Engadget"
     }
   ]
 }
